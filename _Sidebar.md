@@ -7,3 +7,4 @@
 ## Changelogs
 
 &nbsp;&nbsp;&nbsp;[1.3.1](https://github.com/petrolpark/Create-Library/wiki/1.3.1)<br>
+&nbsp;&nbsp;&nbsp;[1.3.2](https://github.com/petrolpark/Create-Library/wiki/1.3.2)<br>
