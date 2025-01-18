@@ -1,1 +1,1 @@
-Welcome to the Create-Library wiki!
+Welcome to the wiki for my Minecraft mod library, AKA the Petrolpark Library.
