@@ -1,9 +1,9 @@
-### [Home](https://github.com/petrolpark/Create-Library/wiki/Home)
+## [Home](https://github.com/petrolpark/Create-Library/wiki/Home)
 
-### For Developers
+## For Developers
 
-## [Contamination](https://github.com/petrolpark/Create-Library/wiki/Contamination)
+### [Contamination](https://github.com/petrolpark/Create-Library/wiki/Contamination)
 
-### Changelogs
+## Changelogs
 
 &nbsp;&nbsp;&nbsp;[1.3.1](https://github.com/petrolpark/Create-Library/wiki/1.3.1)<br>
