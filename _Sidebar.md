@@ -4,7 +4,7 @@
 
 ### [Contamination](https://github.com/petrolpark/Create-Library/wiki/Contamination)
 ### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
-[Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)
+[Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)<br>
 [Entity Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Entity-Number-Providers)
 
 ## Changelogs
