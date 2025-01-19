@@ -1,6 +1,6 @@
 Vanilla Minecraft has an API that provides [Number Providers](https://minecraft.wiki/w/Loot_table#Number_provider), which are used in Loot Tables, Advancements and other data-driven systems to get numbers. This library provides a few new Number Providers, as well as expanding the system with [Item Stack Number Providers](#item-stack-number-providers) and [Entity Number Providers](#entity-number-providers), which are Number Providers parameterized with an Item Stack or Entity respectively. They are a numerical equivalent of [Predicates](https://minecraft.wiki/w/Predicate) (also called Loot Conditions).
 
-## Context Entity Property
+### Context Entity Property
 
 Example:
 
@@ -23,7 +23,20 @@ Make sure you consult the Minecraft code to know which Loot Parameter correspond
 
  `value` must be an [Entity Number Provider](#entity-number-providers).
 
-## Tool Property
+### Tool Property
+
+Example:
+
+```json
+{
+    "type": "petrolpark:tool_property",
+    "value": {
+        ...
+    }
+}
+```
+
+Gets the tool Item Stack available in the Loot Context and returns some value from them. `value` must be an [Item Stack Number Provider](#item-stack-number-providers). Note that the `minecraft:tool` Loot Context Param is not available in some Loot Contexts (such as when an entity is killed, for which you might want to use a [Context Entity Property](#context-entity-property) Provider with an [Equipment Property](#equipment-property) Provider to get the mainhand weapon).
 
 ## Group Function Number Providers
 
