@@ -112,6 +112,8 @@ Example:
 
 No fields. Returns the count of the Item Stack.
 
+***
+
 ### Enchantment
 
 Example:
@@ -123,6 +125,8 @@ Example:
 ```
 
 Returns the level of the given Enchantment on the Item Stack. If the Item Stack does not have that Enchantment it will give `0`. The field `enchantment` must be the valid ID of an Enchantment.
+
+***
 
 # Entity Number Providers
 
@@ -139,6 +143,8 @@ Example:
 ```
 
 No fields. Returns the Experience Level of the Entity if they are a Player, or `0` otherwise.
+
+***
 
 ### Equipment Property
 
