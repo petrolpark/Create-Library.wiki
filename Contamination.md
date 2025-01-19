@@ -4,5 +4,19 @@ This library introduces an API for **Contamination**. This allows various object
 
 - **Contaminant** - A property a contaminable object can have
 - **Contamination** - The set of all Contaminants possessed by an Item (or other object). Every Item Stack has a unique Contamination, but they can share Contaminants.
-- **Contaminable** - The whole class of objects that can have Contaminations. This library supplied two main Contaminables: Items and Fluids.
+- **Contaminable** - The whole class of objects that can have Contaminations. This library supplies two main Contaminables: Items and Fluids.
+
+### Using Contamination in Game
+
+You can obtain the Contamination of an object with the static method:
+
+```java
+IContamination.get(Object)
+```
+
+However, there are faster methods for if you know the type of the object:
+
+```java
+ItemContamination.get(ItemStack)
+```
 
