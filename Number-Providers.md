@@ -1,5 +1,7 @@
 Vanilla Minecraft has an API that provides [Number Providers](https://minecraft.wiki/w/Loot_table#Number_provider), which are used in Loot Tables, Advancements and other data-driven systems to get numbers. This library provides a few new Number Providers, as well as expanding the system with [Item Stack Number Providers](#item-stack-number-providers) and [Entity Number Providers](#entity-number-providers), which are Number Providers parameterized with an Item Stack or Entity respectively. They are a numerical equivalent of [Predicates](https://minecraft.wiki/w/Predicate) (also called Loot Conditions).
 
+***
+
 ### Context Entity Property
 
 Example:
@@ -9,7 +11,7 @@ Example:
     "type": "petrolpark:context_entity_property",
     "target": "this",
     "value": {
-        ...
+        "type": "petrolpark:experience_level"
     }
 }
 ```
@@ -23,6 +25,8 @@ Make sure you consult the Minecraft code to know which Loot Parameter correspond
 
  `value` must be an [Entity Number Provider](#entity-number-providers).
 
+***
+
 ### Tool Property
 
 Example:
@@ -31,16 +35,18 @@ Example:
 {
     "type": "petrolpark:tool_property",
     "value": {
-        ...
+        "type": "petrolpark:count"
     }
 }
 ```
 
 Gets the tool Item Stack available in the Loot Context and returns some value from them. `value` must be an [Item Stack Number Provider](#item-stack-number-providers). Note that the `minecraft:tool` Loot Context Param is not available in some Loot Contexts (such as when an entity is killed, for which you might want to use a [Context Entity Property](#context-entity-property) Provider with an [Equipment Property](#equipment-property) Provider to get the mainhand weapon).
 
+***
+
 ## Group Function Number Providers
 
-These subset of Number Providers perform operations on lists of other Number Providers. They all have a field `values` which expects an array of other Number Providers (inline constant Number Providers are acceptable). Negative numbers work as expected.
+This subset of Number Providers perform operations on lists of other Number Providers. They all have a field `values` which expects an array of other Number Providers (inline constant Number Providers are acceptable). Negative numbers work as expected.
 
 ## Sum
 
@@ -119,3 +125,33 @@ Example:
 Returns the level of the given Enchantment on the Item Stack. If the Item Stack does not have that Enchantment it will give `0`. The field `enchantment` must be the valid ID of an Enchantment.
 
 # Entity Number Providers
+
+Entity Number Providers generate numbers based off of properties of an Entity. Whenever they are used, a valid Entity will be available in context.
+
+### Experience Level
+
+Example:
+
+```json
+{
+    "type": "petrolpark:experience_level"
+}
+```
+
+No fields. Returns the Experience Level of the Entity if they are a Player, or `0` otherwise.
+
+### Equipment Property
+
+Example:
+
+```json
+{
+    "type": "petrolpark:equipment_property",
+    "slot": "mainhand",
+    "value": {
+        "type": "petrolpark:count"
+    }
+}
+```
+
+Gets the Item in a slot of an Entity (if they have one) and gets some value from it. `slot` can be any of `mainhand`, `offhand`, `feet`, `legs`, `chest` or `head`. `value` must be an [Item Stack Number Provider](#item-stack-number-providers).
