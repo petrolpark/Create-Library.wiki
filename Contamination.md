@@ -1,0 +1,8 @@
+This library introduces an API for **Contamination**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Contaminants**. These are simple objects that these contaminable things either do or do not possess. Contaminants are preserved when crafting with Items.
+
+### Definitions as used in the API
+
+- **Contaminant** - A property a contaminable object can have
+- **Contamination** - The set of all Contaminants possessed by an Item (or other object). Every Item Stack has a unique Contamination, but they can share Contaminants.
+- **Contaminable** - The whole class of objects that can have Contaminations. This library supplied two main Contaminables: Items and Fluids.
+
