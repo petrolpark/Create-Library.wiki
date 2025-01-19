@@ -2,7 +2,7 @@ This library introduces an API for **Contamination**. This allows various object
 
 ### Definitions as used in the API
 
-- **Contaminant** - A property a contaminable object can have.
+- **Contaminant** - A property a contaminable object can have. These are of the class `Contaminant`.
 - **Contamination** - The set of all Contaminants possessed by an Item (or other object). Every Item Stack has a unique Contamination, but they can share Contaminants. These implement the interface `IContamination`.
 - **Contaminable** - The whole class of objects that can have Contaminations. This library supplies two main Contaminables: Items and Fluids.
 
