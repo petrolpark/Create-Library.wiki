@@ -122,6 +122,7 @@ Example:
 {
     "type": "petrolpark:enchantment_level",
     "enchantment": "minecraft:sharpness"
+}
 ```
 
 Returns the level of the given Enchantment on the Item Stack. If the Item Stack does not have that Enchantment it will give `0`. The field `enchantment` must be the valid ID of an Enchantment.
