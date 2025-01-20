@@ -4,7 +4,7 @@ Contaminants can have any number of children and any number of parents. Note tha
 
 Notes on use of Contaminants with children:
 
-- If a Contaminant is added to a Contamination with `IContamination.contaminate(Contaminant)` all of its children will also be added
-- Contaminants cannot be removed from a Contamination with `IContamination.decontaminate(Contaminant)` or `decontaminateOnly(Contaminant)` if they have any parent remaining in the Contamination
-- Removing a Contaminant with `IContamination.decontaminate(Contaminant)` will also remove all of its children that do not have another parent remaining in the Contamination
-- Removing a Contaminant with `IContamination.decontaminateOnly(Contaminant)` will remove that Contaminant, but not any of its children
+- If a Contaminant is added to a Contamination with `IContamination.contaminate(Contaminant)` all of its children will also be added.
+- Contaminants cannot be removed from a Contamination with `IContamination.decontaminate(Contaminant)` or `decontaminateOnly(Contaminant)` if they have any parent remaining in the Contamination.
+- Removing a Contaminant with `IContamination.decontaminate(Contaminant)` will also remove all of its children that do not have another parent remaining in the Contamination.
+- Removing a Contaminant with `IContamination.decontaminateOnly(Contaminant)` will remove that Contaminant, but not any of its children.
