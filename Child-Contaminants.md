@@ -1,4 +1,4 @@
-[Contaminants](https://github.com/petrolpark/Create-Library/wiki/Contamination) can define "children". These are Contaminants which any contaminable object has by virtue of having the parent Contaminant. For example, the Contaminant `examplemod:non_vegan` would be a good candidate for the child of the Contaminant `examplemod:non_vegetarian` if anything Contaminated as non-vegetarian should also be considered non-vegan.
+[Contaminants](https://github.com/petrolpark/Create-Library/wiki/Contamination) can define "children". These are Contaminants which any contaminable object has by virtue of having the parent Contaminant. For example, the Contaminant `examplemod:non_vegetarian` would be a good candidate for the child of the Contaminant `examplemod:non_vegan` if anything Contaminated as non-vegetarian should also be considered non-vegan.
 
 Contaminants can have any number of children and any number of parents. Note that parents of a parent (etc) are still considered direct parents and are treated the exact same way. Same for children of children (etc). 
 
