@@ -17,4 +17,5 @@
 &nbsp;&nbsp;&nbsp;[1.4.0](https://github.com/petrolpark/Create-Library/wiki/1.4.0)<br>
 &nbsp;&nbsp;&nbsp;[1.4.1](https://github.com/petrolpark/Create-Library/wiki/1.4.1)<br>
 &nbsp;&nbsp;&nbsp;[1.4.2](https://github.com/petrolpark/Create-Library/wiki/1.4.2)<br>
+&nbsp;&nbsp;&nbsp;[1.4.3](https://github.com/petrolpark/Create-Library/wiki/1.4.3)<br>
 &nbsp;&nbsp;&nbsp;[1.5.0](https://github.com/petrolpark/Create-Library/wiki/1.5.0)<br>
