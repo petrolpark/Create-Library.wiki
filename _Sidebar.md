@@ -23,3 +23,4 @@
 &nbsp;&nbsp;&nbsp;[1.4.5](https://github.com/petrolpark/Create-Library/wiki/1.4.5)<br>
 &nbsp;&nbsp;&nbsp;[1.4.6](https://github.com/petrolpark/Create-Library/wiki/1.4.6)<br>
 &nbsp;&nbsp;&nbsp;[1.4.7](https://github.com/petrolpark/Create-Library/wiki/1.4.7)<br>
+&nbsp;&nbsp;&nbsp;[1.4.8](https://github.com/petrolpark/Create-Library/wiki/1.4.8)<br>
