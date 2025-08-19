@@ -31,3 +31,4 @@
 &nbsp;&nbsp;&nbsp;[1.4.13](https://github.com/petrolpark/Create-Library/wiki/1.4.13)<br>
 &nbsp;&nbsp;&nbsp;[1.4.14](https://github.com/petrolpark/Create-Library/wiki/1.4.14)<br>
 &nbsp;&nbsp;&nbsp;[1.4.15](https://github.com/petrolpark/Create-Library/wiki/1.4.15)<br>
+&nbsp;&nbsp;&nbsp;[1.4.16](https://github.com/petrolpark/Create-Library/wiki/1.4.16)<br>
