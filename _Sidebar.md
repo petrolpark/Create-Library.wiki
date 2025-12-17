@@ -8,6 +8,8 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 - [Defining Contaminants](Contamination#defining-contaminants)
 - [Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
 
+### [[Item Decay]]
+
 ### [[Teams]]
 
 ### [[Wooden Items]]
