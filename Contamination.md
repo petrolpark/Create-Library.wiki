@@ -18,7 +18,7 @@ You can also make a non-`BlockItem` not able to have Contamination by adding it 
 
 ## Recipes
 
-By default, Contaminants are propagated according to each Contaminant's [`preservationProportion`](#defining-contaminants)
+By default, Contaminants are propagated according to each Contaminant's [`preservationProportion`](#defining-contaminants) for a variety of vanilla and Create processes like Crafting, Smelting, Brewing, Milling and Mixing (to name a few). These can be configured more or less individually in the Library's per-world configs.
 
 ## Using Contamination in Game
 
