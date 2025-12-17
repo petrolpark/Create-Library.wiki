@@ -5,9 +5,12 @@
 ### [[Contamination]]
 Flags than can be applied to Item Stacks and other objects and will propagate through crafting
 
-&nbsp;&nbsp;&nbsp;[Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
+- [Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
+
 ### [[Teams]]
+
 ## Loot
+
 ### Loot Table Modifications
 ### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
 &nbsp;&nbsp;&nbsp;[Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)<br>
