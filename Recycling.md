@@ -4,10 +4,16 @@ The Recycling system is an attempt at a versatile and balanced "uncrafting" API.
 RecyclingOutputs outputs = RecyclingManager.getRecyclingOutputs(level, stack);
 ```
 
-This returns a `RecyclingOutputs` object, which is a list of Item Stacks and the expected counts of each. This can be interpreted as a guaranteed count plus a chance at another, and you can roll these results like so:
+This returns a `RecyclingOutputs` object, which is a list of Item Stacks and the expected counts of each. This can be interpreted as a guaranteed count plus a chance at another, and you can roll for these results like so:
 
 ``` java
 outputs.rollStacks(level.random);
+```
+
+By default the `RecyclingOutputs` will include a 100% return, so you get back exactly the average number of Items used to craft the Item being recycled (even if that number is a fraction). But, it is recommended for balance you reduce this output. For example, this will only return 25% of the input Items on average:
+
+```java
+outputs.multiplyAll(0.25f).rollStacks(level.random);
 ```
 
 It tries to automatically produce sensible recycling outputs for vanilla and modded Items. The Library attempts to do this by:
