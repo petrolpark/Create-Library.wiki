@@ -1,4 +1,8 @@
-The Recycling system is an attempt at a versatile and balanced "uncrafting" API. 
+The Recycling system is an attempt at a versatile and balanced "uncrafting" API. If you wish to get the results of recycling an Item, you can do this like so:
+
+```java
+RecyclingManager.getRecyclingOutputs(level, stack);
+```
 
 It tries to automatically produce sensible recycling outputs for vanilla and modded Items. The Library attempts to do this by:
 
