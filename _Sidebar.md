@@ -26,6 +26,8 @@ Further implementations of vanilla's Number Providers used in Loot Tables and Ad
 
 ## Recipes
 
+### [[Advanced Ingredients]]
+
 ### [[Recycling]]
 Balanced and versatile "uncrafting" API
 
