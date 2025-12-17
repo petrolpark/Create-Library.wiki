@@ -62,3 +62,5 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
 
 - `color` is the color of the tooltip that renders when a Contaminable does not have a Contaminant. Note you will only see this tooltip if the Item belongs to the Tag `yourmodid:contaminant/your_contaminant/show_if_absent`.
 
+- `children` is a list of [[Child Contaminants]] IDs.
+
