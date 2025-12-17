@@ -33,5 +33,7 @@ contamination.decontaminate(myContaminant)
 
 ```
 
+## Defining Contaminants
 
+Contaminants (as defined above) are data-driven objects, meaning they can be added by datapacks (and any datapack-modifying programs like KubeJS).
 
