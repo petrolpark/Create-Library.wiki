@@ -1,7 +1,13 @@
 The Recycling system is an attempt at a versatile and balanced "uncrafting" API. If you wish to get the results of recycling an Item, you can do this like so:
 
 ```java
-RecyclingManager.getRecyclingOutputs(level, stack);
+RecyclingOutputs outputs = RecyclingManager.getRecyclingOutputs(level, stack);
+```
+
+This returns a `RecyclingOutputs` object, which is a list of Item Stacks and the expected counts of each. This can be interpreted as a guaranteed count plus a chance at another, and you can roll these results like so:
+
+``` java
+outputs.rollStacks(level.random);
 ```
 
 It tries to automatically produce sensible recycling outputs for vanilla and modded Items. The Library attempts to do this by:
