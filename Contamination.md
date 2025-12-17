@@ -6,7 +6,7 @@ This Library introduces an API for **Contamination**. This allows various object
 - **Contamination** - The set of all Contaminants possessed by an Item (or other object). Every Item Stack has a unique Contamination, but they can share Contaminants. These implement the interface `IContamination`.
 - **Contaminable** - The whole class of objects that can have Contaminations. This library supplies two main Contaminables: Items and Fluids.
 
-### Contaminated Items
+## Contaminated Items
 
 The primary use of Contamination is with Item Stacks, as these are the things Players craft with the most. By default, `BlockItem`s (Items which can be placed as Blocks) cannot be Contaminated as Contamination is stored in Item Stacks' [Components](https://docs.neoforged.net/docs/items/datacomponents/) and these are not preserved when Blocks are placed.
 
@@ -16,7 +16,7 @@ If you are a Create add-on, add a `ContaminationBehaviour` to the Block Entity B
 
 You can also make a non-`BlockItem` not able to have Contamination by adding it to the Tag `petrolpark:uncontaminable`.
 
-## Recipes
+### Recipes
 
 By default, Contaminants are propagated according to each Contaminant's [`preservationProportion`](#defining-contaminants) for a variety of vanilla and Create processes like Crafting, Smelting, Brewing, Milling and Mixing (to name a few). These can be configured more or less individually in the Library's per-world configs.
 
