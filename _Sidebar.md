@@ -2,9 +2,9 @@
 
 # API
 
-## [[Contamination]]
-&nbsp;&nbsp;&nbsp;[Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
-## [[Teams]]
+### [[Contamination]]
+[Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
+### [[Teams]]
 ## Loot
 ### Loot Table Modifications
 ### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
@@ -14,7 +14,7 @@
 ### [[Recycling]]
 ### [[Recipe Books]]
 
-## Changelogs
+# Changelogs
 
 &nbsp;&nbsp;&nbsp;[1.3.1](https://github.com/petrolpark/Create-Library/wiki/1.3.1)<br>
 &nbsp;&nbsp;&nbsp;[1.3.2](https://github.com/petrolpark/Create-Library/wiki/1.3.2)<br>
