@@ -18,10 +18,10 @@ outputs.multiplyAll(0.25f).rollStacks(level.random);
 
 The Library tries to automatically produce sensible recycling outputs for vanilla and modded Items. It attempts to do this by:
 
-1. Checking if there is a [Direct Recycling Recipe](#direct-recycling-recipes) for the Item Stack, and if so get its outputs directly and go to step 4.
-2. Checking for any Recipes that produce the Item Stack and implement `IRecyclableRecipe`, and if so try and get its outputs directly and go to step 4.
-3. Checking for any other Recipes whose Recipe Types are `#petrolpark:recyclable`, and try and find [inverses for every Ingredient](#ingredient-inverses) that Recipe has
-4. Applying [Recipe Outputs Modifiers](#recipe-outputs-modifiers)
+1. Checking if there is a [Direct Recycling Recipe](#direct-recycling-recipes) for the Item Stack, and if so getting its `RecyclingOutputs` directly and go to step 4
+2. Checking for any Recipes that produce the Item Stack and implement `IRecyclableRecipe`, and if so try and getting its `RecyclingOutputs` directly and go to step 4
+3. Checking for any other Recipes whose Recipe Types are `#petrolpark:recyclable`, and trying to find [inverses for every Ingredient](#ingredient-inverses) that Recipe has
+4. Applying [Recipe Outputs Modifiers](#recipe-outputs-modifiers) to any `RecyclingResults` from the previous three steps
 
 ### Ingredient Inverses
 
