@@ -21,7 +21,7 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 Data-driven modifications to existing Loot Tables with greater versatility than NeoForge Global Loot Modifiers
 
 ### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
-Further implementations of vanilla's Number Providers used in Loot Tables and Advancements
+Additional implementations of vanilla's Number Providers used in Loot Tables and Advancements
 
 - [Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)<br>
 - [Entity Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Entity-Number-Providers)
