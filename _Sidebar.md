@@ -1,6 +1,6 @@
 # [Home](https://github.com/petrolpark/Create-Library/wiki/Home)
 
-### Depending on Petrolpark's Library
+### [[Depending on the Library]]
 
 # API Reference
 
