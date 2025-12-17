@@ -52,5 +52,7 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
 }
 ```
 
-- `preservationProportion` is the required proportion of total input Items (or total millibuckets of input Fluid etc.) which must have this Contaminant in order for the result to also be given the Contaminant. It must be a number between `0.0` and `1.0` inclusive. For example, if the preservation proportion is `0.5`, then crafting an Iron Ingot out of 4 contaminated and 5 uncontaminated Iron Nuggets will produce an uncontaminated Ingot, but 5 contaminated Nuggets (or greater) will produce a contaminated Ingot. This count only includes contaminable Items (e.g. not `BlockItem`s or Items tagged with `petrolpark:uncontaminable`).
+- `preservationProportion` is the required proportion of total input Items (or total millibuckets of input Fluid etc.) which must have this Contaminant in order for the result to also be given the Contaminant.
+
+  It must be a number between `0.0` and `1.0` inclusive. For example, if the preservation proportion is `0.5`, then crafting an Iron Ingot out of 4 contaminated and 5 uncontaminated Iron Nuggets will produce an uncontaminated Ingot, but 5 contaminated Nuggets (or greater) will produce a contaminated Ingot. This count only includes contaminable Items (e.g. not `BlockItem`s or Items tagged with `petrolpark:uncontaminable`), and does not care about the individual input Items, only the total number.
 
