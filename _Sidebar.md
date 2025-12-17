@@ -16,6 +16,8 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 
 ### [[Wooden Items]]
 
+Blocks and Items that have variants craftable from any mod's wood
+
 ## Loot and Data
 
 ### [[Loot Table Modifications]]
@@ -31,6 +33,8 @@ Additional implementations of vanilla's Number Providers used in Loot Tables and
 ## Recipes
 
 ### [[Advanced Ingredients]]
+
+Extension of NeoForge Ingredients to include descriptions and Loot Table forcing
 
 ### [[Recycling]]
 Balanced and versatile "uncrafting" API
