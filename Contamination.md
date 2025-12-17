@@ -10,6 +10,12 @@ This Library introduces an API for **Contamination**. This allows various object
 
 The primary use of Contamination is with Item Stacks, as these are the things Players craft with the most. By default, `BlockItem`s (Items which can be placed as Blocks) cannot be Contaminated as Contamination is stored in Item Stacks' [Components](https://docs.neoforged.net/docs/items/datacomponents/) and these are not preserved when Blocks are placed.
 
+You can make a `BlockItem` contaminable by adding it to the Item Tag (not Block Tag) `petrolpark:contaminable_blocks`. But getting it to actually remember its Contamination when placed must be done in code, usually by storing the Contamination in a Block Entity associated with the Block. You can use a `GenericContamination` for this.
+
+If you are a Create add-on, add a `ContaminationBehaviour` to the Block Entity Behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose Block Entity Types are in the Tag `petrolpark:contaminable_kinetic`, if you are looking for a code example.
+
+You can also make a non-`BlockItem` not able to have Contamination by adding it to the Tag `petrolpark:uncontaminable`.
+
 ## Using Contamination in Game
 
 You can obtain the Contamination of an object with the static method:
