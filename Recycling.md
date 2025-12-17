@@ -16,20 +16,20 @@ By default the `RecyclingOutputs` will include a 100% return, so you get back ex
 outputs.multiplyAll(0.25f).rollStacks(level.random);
 ```
 
-It tries to automatically produce sensible recycling outputs for vanilla and modded Items. The Library attempts to do this by:
+The Library tries to automatically produce sensible recycling outputs for vanilla and modded Items. It attempts to do this by:
 
-1. Check if there is a [Direct Recycling Recipe](#direct-recycling-recipes) for the Item Stack, and if so get its outputs directly and go to step 4.
-2. Check for any Recipes that produce the Item Stack and implement `IRecyclableRecipe`, and if so try and get its outputs directly and go to step 4.
-3. Check for any other Recipes whose Recipe Types are `#petrolpark:recyclable`, and try and find [inverses for every Ingredient](#ingredient-inverses) that Recipe has
-4. Apply [Recipe Outputs Modifiers](#recipe-outputs-modifiers)
+1. Checking if there is a [Direct Recycling Recipe](#direct-recycling-recipes) for the Item Stack, and if so get its outputs directly and go to step 4.
+2. Checking for any Recipes that produce the Item Stack and implement `IRecyclableRecipe`, and if so try and get its outputs directly and go to step 4.
+3. Checking for any other Recipes whose Recipe Types are `#petrolpark:recyclable`, and try and find [inverses for every Ingredient](#ingredient-inverses) that Recipe has
+4. Applying [Recipe Outputs Modifiers](#recipe-outputs-modifiers)
 
 ### Ingredient Inverses
 
-
+This is the Library's solution to there being multiple ways to craft an Item. 
 
 ### Register Recipe Types to Generate Recycling Recipes For
 
-Implementing `IRecyclableRecipe` provides the greatest control, but is unnecessary if you will just find the [inverses of each Ingredient](#ingredient-inverses). If your Recipe is simple like this, you can simply tag the `RecipeType` with `petrolpark:recyclable`.
+Implementing `IRecyclableRecipe` provides the greatest control, but is unnecessary if you will just find the [inverses of each Ingredient](#ingredient-inverses). If your Recipe is simple like this, you can simply Tag the `RecipeType` with `petrolpark:recyclable`. By default `minecraft:crafting` is the only member of this Tag.
 
 ### Direct Recycling Recipes
 
