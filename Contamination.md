@@ -6,6 +6,8 @@ This Library introduces an API for **Contamination**. This allows various object
 - **Contamination** - The set of all Contaminants possessed by an Item (or other object). Every Item Stack has a unique Contamination, but they can share Contaminants. These implement the interface `IContamination`.
 - **Contaminable** - The whole class of objects that can have Contaminations. This library supplies two main Contaminables: Items and Fluids.
 
+By default, `BlockItem`s (Items which can be placed as Blocks) cannot be Contaminated.
+
 ## Using Contamination in Game
 
 You can obtain the Contamination of an object with the static method:
@@ -45,8 +47,10 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
  "color": 5635925,
  "absentColor": 16733525,
  "children": [
-  "yourmodid:other_contaminant
+  "yourmodid:other_contaminant"
  ]
 }
 ```
+
+- `preservationProportion` is the required proportion of total input Items (or total millibuckets of input Fluid etc.) which must have this Contaminant in order for the result to also be given the Contaminant. It must be a number between `0.0` and `1.0` inclusive. For example, if the preservation proportion is `0.5`, then crafting an Iron Ingot out of 4 contaminated and 5 uncontaminated Iron Nuggets will produce an uncontaminated Ingot, but 5 contaminated Nuggets (or greater) will produce a contaminated Ingot. This count only includes contaminable Items (e.g. not `BlockItem`s or Items tagged with `petrolpark:uncontaminable`).
 
