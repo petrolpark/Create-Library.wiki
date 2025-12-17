@@ -21,16 +21,16 @@ The Library tries to automatically produce sensible recycling outputs for vanill
 1. Checking if there is a [Direct Recycling Recipe](#direct-recycling-recipes) for the Item Stack, and if so getting its `RecyclingOutputs` directly and go to step 4
 2. Checking for any Recipes that produce the Item Stack and implement `IRecyclableRecipe`, and if so try and getting its `RecyclingOutputs` directly and go to step 4
 3. Checking for any other Recipes whose Recipe Types are `#petrolpark:recyclable`, and trying to find [inverses for every Ingredient](#ingredient-inverses) that Recipe has
-4. Applying [Recipe Outputs Modifiers](#recipe-outputs-modifiers) to any `RecyclingResults` from the previous three steps
+4. Applying [Recipe Outputs Modifiers](#recycling-outputs-modifiers) to any `RecyclingResults` from the previous three steps
 
 ### Ingredient Inverses
 
 This is the Library's solution to there being multiple ways to craft an Item. 
 
-### Register Recipe Types to Generate Recycling Recipes For
+### Register Recipe Types to Generate `RecyclingOutputs` For
 
 Implementing `IRecyclableRecipe` provides the greatest control, but is unnecessary if you will just find the [inverses of each Ingredient](#ingredient-inverses). If your Recipe is simple like this, you can simply Tag the `RecipeType` with `petrolpark:recyclable`. By default `minecraft:crafting` is the only member of this Tag.
 
 ### Direct Recycling Recipes
 
-### 
+## Recycling Outputs Modifiers
