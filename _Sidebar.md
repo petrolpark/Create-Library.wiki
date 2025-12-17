@@ -5,6 +5,7 @@
 ### [[Contamination]]
 Flags than can be applied to Item Stacks and other objects and will propagate through crafting
 
+- [Defining Contaminants](Contamination#defining-contaminants)
 - [Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
 
 ### [[Teams]]
