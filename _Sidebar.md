@@ -23,8 +23,11 @@ Further implementations of vanilla's Number Providers used in Loot Tables and Ad
 
 ## Recipes
 
-- [[Recycling]]
-- [[Recipe Books]]
+### [[Recycling]]
+Balanced and versatile "uncrafting" API
+
+### [[Recipe Books]]
+Gating Recipes for vanilla and modded Blocks behind Item unlocks
 
 # Changelogs
 
