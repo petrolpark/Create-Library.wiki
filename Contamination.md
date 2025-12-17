@@ -28,7 +28,7 @@ ItemContamination.propagate(streamOfMyInputStacks, outputStack);
 
 This exact thing is done numerous times in the Library's code. See `CraftingMenuMixin` and `AbstractCookingRecipeMixin` for examples. You should also trigger [[Item Decay]] at these points.
 
-## Using Contamination in Game
+## Using Contamination in Code
 
 You can obtain the Contamination of an object with the static method:
 
@@ -54,6 +54,12 @@ contamination.contaminate(myContaminant)
 contamination.decontaminate(myContaminant)
 
 ```
+
+## Using Contamination in Datapacks
+
+Contamination can also be accessed in data-driven resources like Loot Tables, Advancements and Recipes.
+
+TODO
 
 ## Defining Contaminants
 
@@ -84,10 +90,16 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
 
 - `children` is a list of [[Child Contaminants]] IDs. It can be empty.
 
-You must also add the following entries to your language files:
+You must also add the following entries to your language files (unless your Contaminant is Tagged `petrolpark:hidden`):
 
 ```json
  "contaminant.yourmodid.your_contaminant": "Has my Contaminant",
  "contaminant.yourmodid.your_contaminant.absent": "Doesn't have my Contaminant"
 ```
 
+You can add Items to two Tags relating to your Contaminant:
+
+- `yourmodid:contaminant/your_contaminant/intrinsic` will cause all Item Stacks of that Item to always have the Contaminant no matter how they are created. They can be propagated as usual.
+- `yourmodid:contaminant/your_contaminant/show_if_absent` will cause the tooltip not to render if an Item Stack has the Contaminant, but to render the `.absent` tooltip to render if it does *not* have it.
+
+If you add the Contaminant itself to the Tag `petrolpark:hidden`, the tooltip will not show in either case.
