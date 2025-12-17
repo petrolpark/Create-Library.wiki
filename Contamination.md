@@ -20,13 +20,13 @@ You can also make a non-`BlockItem` not able to have Contamination by adding it 
 
 By default, Contaminants are propagated according to each Contaminant's [`preservationProportion`](#defining-contaminants) for a variety of vanilla and Create processes like Crafting, Smelting, Brewing, Milling and Mixing (to name a few). These can be configured more or less individually in the Library's per-world configs.
 
-It is strongly recommended that if you are developing a mod with this Library as a strict dependent that you propagate Contaminants in your mod's recipes. This can be as simple as calling the following:
+It is strongly recommended that if you are developing a mod with this Library as a strict dependent that you propagate Contaminants in your mod's Recipes whenever they are crafted. This can be as simple as calling the following:
 
 ```java
 ItemContamination.propagate(streamOfMyInputStacks, outputStack);
 ```
 
-This exact thing is done numerous times in the Library's code. See `CraftingMenuMixin` and `AbstractCookingRecipeMixin` for examples. You should also trigger [[Item Decay]].
+This exact thing is done numerous times in the Library's code. See `CraftingMenuMixin` and `AbstractCookingRecipeMixin` for examples. You should also trigger [[Item Decay]] at these points.
 
 ## Using Contamination in Game
 
