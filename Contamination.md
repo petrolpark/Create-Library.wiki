@@ -6,7 +6,9 @@ This Library introduces an API for **Contamination**. This allows various object
 - **Contamination** - The set of all Contaminants possessed by an Item (or other object). Every Item Stack has a unique Contamination, but they can share Contaminants. These implement the interface `IContamination`.
 - **Contaminable** - The whole class of objects that can have Contaminations. This library supplies two main Contaminables: Items and Fluids.
 
-By default, `BlockItem`s (Items which can be placed as Blocks) cannot be Contaminated.
+### Contaminated Items
+
+The primary use of Contamination is with Item Stacks, as these are the things Players craft with the most. By default, `BlockItem`s (Items which can be placed as Blocks) cannot be Contaminated as Contamination is stored in Item Stacks' [Components](https://docs.neoforged.net/docs/items/datacomponents/) and these are not preserved when Blocks are placed.
 
 ## Using Contamination in Game
 
@@ -62,7 +64,7 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
 
 - `color` is the color of the tooltip that renders when an Item Stack does not have a Contaminant. Note you will only see this tooltip if the Item belongs to the Tag `yourmodid:contaminant/your_contaminant/show_if_absent`.
 
-- `children` is a list of [[Child Contaminants]] IDs.
+- `children` is a list of [[Child Contaminants]] IDs. It can be empty.
 
 You must also add the following entries to your language files:
 
