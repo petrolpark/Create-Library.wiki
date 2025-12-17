@@ -35,5 +35,18 @@ contamination.decontaminate(myContaminant)
 
 ## Defining Contaminants
 
-Contaminants (as defined above) are data-driven objects, meaning they can be added by datapacks (and any datapack-modifying programs like KubeJS).
+Contaminants (as defined above) are data-driven objects, meaning they can be added by datapacks (and any datapack-modifying programs like KubeJS). Contaminables are not.
+
+Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neoforged.net/docs/concepts/registries/) and can be registered in the usual way by adding a file `data/yourmodid/petrolpark/contaminant/your_contaminant` with the following contents:
+
+```json
+{
+ "preservationProportion": 0.5,
+ "color": 5635925,
+ "absentColor": 16733525,
+ "children": [
+  "yourmodid:other_contaminant
+ ]
+}
+```
 
