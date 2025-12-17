@@ -6,9 +6,13 @@
 &nbsp;&nbsp;&nbsp;[Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
 ## [[Teams]]
 ## Loot
+### Loot Table Modifications
 ### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
 [Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)<br>
 [Entity Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Entity-Number-Providers)
+## Recipes
+### [[Recycling]]
+### [[Recipe Books]]
 
 ## Changelogs
 
