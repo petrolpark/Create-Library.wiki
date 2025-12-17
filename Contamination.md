@@ -1,4 +1,4 @@
-This library introduces an API for **Contamination**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Contaminants**. These are simple objects that these contaminable things either do or do not possess. Contaminants are preserved when crafting with Items.
+This Library introduces an API for **Contamination**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Contaminants**. These are simple flags that these contaminable things either do or do not possess. A key feature of these Contaminants is that they are preserved when crafting with Items.
 
 ### Definitions as used in the API
 
