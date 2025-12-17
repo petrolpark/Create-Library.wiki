@@ -10,6 +10,8 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 
 ### [[Teams]]
 
+### [[Wood Items]]
+
 ## Loot and Data
 
 ### [[Loot Table Modifications]]
