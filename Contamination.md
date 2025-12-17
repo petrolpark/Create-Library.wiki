@@ -16,6 +16,10 @@ If you are a Create add-on, add a `ContaminationBehaviour` to the Block Entity B
 
 You can also make a non-`BlockItem` not able to have Contamination by adding it to the Tag `petrolpark:uncontaminable`.
 
+## Recipes
+
+By default, Contaminants are propagated according to each Contaminant's `[preservationProportion](#defining-contaminants)`
+
 ## Using Contamination in Game
 
 You can obtain the Contamination of an object with the static method:
