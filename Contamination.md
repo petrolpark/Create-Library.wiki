@@ -39,7 +39,7 @@ contamination.decontaminate(myContaminant)
 
 Contaminants (as defined above) are data-driven objects, meaning they can be added by datapacks (and any datapack-modifying programs like KubeJS). Contaminables are not.
 
-Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neoforged.net/docs/concepts/registries/) and can be registered in the usual way by adding a file `data/yourmodid/petrolpark/contaminant/your_contaminant` with the following contents:
+Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neoforged.net/docs/concepts/registries/) and can be registered in the usual way by adding a file `data/yourmodid/petrolpark/contaminant/your_contaminant.json` with the following structure:
 
 ```json
 {
@@ -56,7 +56,9 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
 
   For example, if the preservation proportion is `0.5`, then crafting an Iron Ingot out of 4 contaminated and 5 uncontaminated Iron Nuggets will produce an uncontaminated Ingot, but 5 contaminated Nuggets (or greater) will produce a contaminated Ingot. This count only includes contaminable Items (e.g. not `BlockItem`s or Items tagged with `petrolpark:uncontaminable`), and does not care about the individual input Items, only the total number.
 
-  `preservationProportion: 0.0` will mean any contaminated inputs at all will produce a contaminated output
+  `preservationProportion: 0.0` will mean any contaminated inputs at all will produce a contaminated output.
 
-- `color` is the color (as a 6-digit hexadecimal color code converted to denary) of the tooltip that renders when a Contaminable has the Contaminant
+- `color` is the color (as a 6-digit hexadecimal color code converted to denary) of the tooltip that renders when a Contaminable has the Contaminant.
+
+- `color` is the color of the tooltip that renders when a Contaminable does not have a Contaminant. Note you will only see this tooltip if the Item belongs to the Tag `yourmodid:contaminant/your_contaminant/show_if_absent`.
 
