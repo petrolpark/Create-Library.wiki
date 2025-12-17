@@ -1,0 +1,1 @@
+**Wooden Items** refers specifically to Blocks and Items that can be crafted out of any wood, vanilla or modded.
