@@ -11,11 +11,12 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 
 ## Loot
 
-### Loot Table Modifications
+### [[Loot Table Modifications]]
 
 Data-driven modifications to existing Loot Tables with greater versatility than NeoForge Global Loot Modifiers
 
 ### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
+Further implementations of vanilla's Number Providers used in Loot Tables and Advancements
 &nbsp;&nbsp;&nbsp;[Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)<br>
 &nbsp;&nbsp;&nbsp;[Entity Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Entity-Number-Providers)
 ## Recipes
