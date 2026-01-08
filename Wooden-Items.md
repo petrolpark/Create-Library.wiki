@@ -28,7 +28,7 @@ The textures which will be replaced are unfortunately hard-coded, and are limite
 - `minecraft:block/oak_door_bottom`
 - `minecraft:block/oak_trapdoor`
 
-For each texture, the library will try to search for the matching texture for the type of wood given in the `petrolpark:wood` Data Component. Each texture will default to oak. Wooden Items will have their wood automatically applied to the model, but for [[Blocks]] this information must be supplied manually.
+For each texture, the library will try to search for the matching texture for the type of wood given in the `petrolpark:wood` Data Component. Each texture will default to oak. Wooden Items will have their wood automatically applied to the model, but for [Blocks](#blocks) this information must be supplied manually.
 ```
 
 You will have to manage `wood` yourself.
@@ -52,5 +52,9 @@ When the Wooden Item is crafted, all Ingredients conforming to those listed abov
 
 ## Blocks
 
+For your Wooden Item to be placeable, the type of wood must be stored, so it must be a Block Entity. It must:
 
+1. Confer the wood type of the Item to the Block when it is placed
+2. Supply the wood to the model
+3. Confer the wood type to the Item when the Block is broken
 
