@@ -28,14 +28,10 @@ The textures which will be replaced are unfortunately hard-coded, and are limite
 - `minecraft:block/oak_door_bottom`
 - `minecraft:block/oak_trapdoor`
 
-For each texture, the library will try to search for the matching texture for the type of wood given in the `petrolpark:wood` Data Component. Each texture will default to oak. Wooden Items will have their wood automatically applied to the model, but for Blocks this information must be supplied in the `ModelData`, probably through implementing this in your BlockEntity:
-
-```java
-@Override
-public ModelData getModelData() {
-    return ModelData.builder().with(WoodenModel.WOOD_PROPERTY, wood);
-};
+For each texture, the library will try to search for the matching texture for the type of wood given in the `petrolpark:wood` Data Component. Each texture will default to oak. Wooden Items will have their wood automatically applied to the model, but for [[Blocks]] this information must be supplied manually.
 ```
+
+You will have to manage `wood` yourself.
 
 ## Crafting Recipes
 
@@ -53,6 +49,8 @@ For your Item to be crafted from arbitrary wood types, you must use a `petrolpar
 - `T` for trapdoors (tagged `minecraft:wooden_trapdoors`)
 
 When the Wooden Item is crafted, all Ingredients conforming to those listed above must be the same wood type, and this wood will be conferred to the output. Any Ingredients with the `petrolpark:wood` Data Component must also match. Your recipe must include at least one of the Ingredients listed above to parse correctly (as otherwise there is no way of knowing which wood to confer to the result).
+
+## Blocks
 
 
 
