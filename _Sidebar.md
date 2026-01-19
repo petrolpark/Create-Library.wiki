@@ -36,7 +36,7 @@ Additional implementations of vanilla's Number Providers used in Loot Tables and
 
 Extension of NeoForge Ingredients to include descriptions and Loot Table forcing
 
-### [[Recycling]]
+### ~~[[Recycling]]~~
 Balanced and versatile "uncrafting" API
 
 ### [[Recipe Books]]
