@@ -29,9 +29,6 @@ The textures which will be replaced are unfortunately hard-coded, and are limite
 - `minecraft:block/oak_trapdoor`
 
 For each texture, the library will try to search for the matching texture for the type of wood given in the `petrolpark:wood` Data Component. Each texture will default to oak. Wooden Items will have their wood automatically applied to the model, but for [Blocks](#blocks) this information must be supplied manually.
-```
-
-You will have to manage `wood` yourself.
 
 ## Crafting Recipes
 
