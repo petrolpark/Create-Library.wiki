@@ -43,6 +43,7 @@ For your Item to be crafted from arbitrary wood types, you must use a `petrolpar
 - `L` for logs (tagged `minecraft:logs`)
 - `l` for stripped logs (tagged `c:stripped_logs`)
 - `E` for leaves (tagged `minecraft:leaves` or `minecraft:wart_blocks`)
+- `A` for saplings (tagged `minecraft:saplings`)
 - `p` for pressure plates (tagged `minecraft:wooden_pressure_plates`)
 - `D` for doors (tagged `minecraft:wooden_doors`)
 - `T` for trapdoors (tagged `minecraft:wooden_trapdoors`)
