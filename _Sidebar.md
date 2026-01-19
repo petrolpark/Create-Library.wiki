@@ -30,8 +30,11 @@ Blocks and Items that have variants craftable from any mod's wood
 ### [[Loot Table Modifications]]
 Data-driven modifications to existing Loot Tables with greater versatility than NeoForge Global Loot Modifiers
 
+### [[Rewards]]
+Data-driven changes to the world (give Items, XP, unlock Villager Trades)
+
 ### [[Shops]]
-Levelable Shops shared between [[Teams]]
+Levelable "Shops" shared between [[Teams]] giving [[Rewards]] for randomly-generated Item requests
 
 ### [[Number Providers]]
 Additional implementations of vanilla's Number Providers used in Loot Tables and Advancements
