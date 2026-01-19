@@ -12,7 +12,11 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 
 ### [[Item Decay]]
 
+Timers that can be attached to Item Stacks to modify them after a given time, no matter what Inventory they are in
+
 ### [[Teams]]
+
+A way for mods to detect groupings of Players and store information on these groupings
 
 ### [[Wooden Items]]
 
@@ -36,7 +40,7 @@ Additional implementations of vanilla's Number Providers used in Loot Tables and
 
 Extension of NeoForge Ingredients to include descriptions and Loot Table forcing
 
-### ~~[[Recycling]]~~
+### ~~[[Recycling]]~~ (page under construction)
 Balanced and versatile "uncrafting" API
 
 ### [[Recipe Books]]
