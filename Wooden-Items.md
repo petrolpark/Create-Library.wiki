@@ -97,3 +97,16 @@ This is done for you if you extend `WoodBlockEntity` and include the appropriate
 }
 ```
 
+Example of the datagen for this:
+
+```java
+lootTable()
+ .withPool(
+  lt.applyExplosionCondition(b, lootPool()
+   .setRolls(ConstantValue.exactly(1f))
+   .add(lootTableItem(b).apply(CopyComponentsFunction.copyComponents(CopyComponentsFunction.Source.BLOCK_ENTITY)
+    .include(PetrolparkDataComponentTypes.WOOD)
+   ))
+  )
+ )
+```
