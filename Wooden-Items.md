@@ -38,15 +38,20 @@ You will have to manage `wood` yourself.
 For your Item to be crafted from arbitrary wood types, you must use a `petrolpark:wooden_crafting_shaped` Recipe. This is formatted like a vanilla [shaped Recipe](https://minecraft.wiki/w/Recipe#crafting_shaped), with the exception that certain symbols are reserved for certain Item tags. These are:
 
 - `P` for planks (tagged `minecraft:planks`)
-- `_` for slabs (tagged `minecraft:wooden_slabs`)
+- `s` for slabs (tagged `minecraft:wooden_slabs`)
 - `S` for stairs (tagged `minecraft:wooden_stairs`)
 - `F` for fences (tagged `c:fences/wooden`)
 - `G` for fence gates (tagged `c:fence_gates/wooden`)
-- `B` for buttons (tagged `minecraft:wooden_buttons`)
+- `b` for buttons (tagged `minecraft:wooden_buttons`)
 - `L` for logs (tagged `minecraft:logs`)
-- `s` for stripped logs (tagged `c:stripped_logs`)
+- `l` for stripped logs (tagged `c:stripped_logs`)
+- `E` for leaves (tagged `minecraft:leaves` or `minecraft:wart_blocks`)
+- `p` for pressure plates (tagged `minecraft:wooden_pressure_plates`)
 - `D` for doors (tagged `minecraft:wooden_doors`)
 - `T` for trapdoors (tagged `minecraft:wooden_trapdoors`)
+- `I` for signs (tagged `minecraft:signs`)
+- `H` for hanging signs (tagged `minecraft:hanging_signs`)
+- `B` for boats (tagged `minecraft:boats`)
 
 When the Wooden Item is crafted, all Ingredients conforming to those listed above must be the same wood type, and this wood will be conferred to the output. Any Ingredients with the `petrolpark:wood` Data Component must also match. Your recipe must include at least one of the Ingredients listed above to parse correctly (as otherwise there is no way of knowing which wood to confer to the result).
 
