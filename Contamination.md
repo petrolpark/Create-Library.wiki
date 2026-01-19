@@ -86,7 +86,7 @@ Contaminants belong to the `petrolpark:contaminant` [Registry](https://docs.neof
 
 - `color` is the color (as a 6-digit hexadecimal color code converted to denary) of the tooltip that renders when an Item Stack has the Contaminant.
 
-- `color` is the color of the tooltip that renders when an Item Stack does not have a Contaminant. Note you will only see this tooltip if the Item belongs to the Tag `yourmodid:contaminant/your_contaminant/show_if_absent`.
+- `absentColor` is the color of the tooltip that renders when an Item Stack does not have a Contaminant. Note you will only see this tooltip if the Item belongs to the Tag `yourmodid:contaminant/your_contaminant/show_if_absent`.
 
 - `children` is a list of [[Child Contaminants]] IDs. It can be empty.
 
