@@ -11,40 +11,47 @@ Flags than can be applied to Item Stacks and other objects and will propagate th
 - [Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
 
 ### [[Item Decay]]
-
 Timers that can be attached to Item Stacks to modify them after a given time, no matter what Inventory they are in
 
 ### [[Teams]]
-
 A way for mods to detect groupings of Players and store information on these groupings
 
-### [[Wooden Items]]
+### [[Wishes]]
+Manipulation of Loot Table randomness and other RNG to give desired Items
 
+### [[Extended Inventory]]
+Additional inventory and hotbar slots for the Player
+
+### [[Wooden Items]]
 Blocks and Items that have variants craftable from any mod's wood
 
 ## Loot and Data
 
 ### [[Loot Table Modifications]]
-
 Data-driven modifications to existing Loot Tables with greater versatility than NeoForge Global Loot Modifiers
 
-### [Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers)
+### [[Shops]]
+Levelable Shops shared between [[Teams]]
+
+### [[Number Providers]]
 Additional implementations of vanilla's Number Providers used in Loot Tables and Advancements
 
-- [Item Stack Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Item-Stack-Number-Providers)<br>
-- [Entity Number Providers](https://github.com/petrolpark/Create-Library/wiki/Number-Providers#Entity-Number-Providers)
+- [[Item Stack Number Providers]]
+- [[Entity Number Providers]]
 
 ## Recipes
 
 ### [[Advanced Ingredients]]
+Extension of NeoForge Ingredients to include descriptions and [Loot Table forcing](https://github.com/petrolpark/Create-Library/wiki/Wishes)
 
-Extension of NeoForge Ingredients to include descriptions and Loot Table forcing
+### [[Item Compression]]
+Work with automatically-detected "compression" Recipes (e.g. Nuggets <-> Ingots <-> Blocks)
 
 ### ~~[[Recycling]]~~ (page under construction)
 Balanced and versatile "uncrafting" API
 
 ### [[Recipe Books]]
-Gating Recipes for vanilla and modded Blocks behind Item unlocks
+Gating Recipes for vanilla and modded Items behind Item unlocks
 
 # Changelogs
 
