@@ -24,6 +24,7 @@ The textures which will be replaced are unfortunately hard-coded, and are limite
 - `minecraft:block/oak_log_top`
 - `minecraft:block/stripped_oak_log`
 - `minecraft:block/stripped_oak_log_top`
+- `minecraft:block/oak_leaves`
 - `minecraft:block/oak_door_top`
 - `minecraft:block/oak_door_bottom`
 - `minecraft:block/oak_trapdoor`
