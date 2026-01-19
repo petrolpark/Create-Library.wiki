@@ -7,7 +7,7 @@ To create a model for a Wooden Item, use the `petrolpark:wooden` Geometry Loader
 ```json
 {
  "loader": "petrolpark:wooden",
- "base": {
+ "template": {
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "minecraft:block/oak_log_top",
