@@ -2,7 +2,7 @@
 
 ## Models
 
-Wooden Item models use the relevant **oak** texture for any texture you want to change based on the wood. At runtime, the oak textures will be replaced with the textures for the correct wood.
+Wooden Item models use the relevant **oak** texture for any texture that should change based on the wood the Item is made of. At runtime, the oak textures will be replaced with the textures for the correct wood.
 
 To create a model for a Wooden Item, use the `petrolpark:wooden` Geometry Loader and place the file in the usual place. This has a single parameter, `template`, which should be the model of the item with the **oak** equivalent for all wood textures. For example, the following just copies the model for Logs:
 
