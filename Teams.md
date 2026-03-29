@@ -6,6 +6,10 @@ The motivation for this system is to allow Players to share progress through som
 
 References to Teams are stored as `ITeam.Provider` objects (non-unique, many instances may exist for the same Team). These provide a `Team` object (unique, one instance per Team) when passed a `Level`. Unlike `ITeams`, `ITeam.Provider`s can be serialized, for example as the `petrolpark:team` Data Component.
 
+All the Teams of which a Player is a member can be accessed with the static method `ITeam.streamAll(Player)`.
+
+The Library provides interfaces allowing Players to choose a Team of which they are a member and bind it to an ItemStack (`ITeamBoundItem`) or Block Entity (`ITeamBoundBlockEntity`). Clicking with the Item (or calling an equivalent method on the Block Entity) brings up a menu that allows them to select a Team, a reference to which is then stored as a `ITeam.Provider`. This Team (and its Data Components) can then be conveniently accessed through the Item (or Block Entity), by any Players which are a member of the selected Team.
+
 # Built-in Implementations
 
 ### Single-Player Teams
