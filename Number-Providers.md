@@ -78,6 +78,22 @@ Example:
 
 Returns the product of the return result of all Number Providers in the list (this example: `2.0`).
 
+### Mean
+
+Example:
+
+```json
+{
+    "type": "petrolpark:mean",
+    "values": [
+        1.0,
+        2.0
+    ]
+}
+```
+
+Returns the arithmetic mean of the return result of all Number Providers in the list (this example: `1.5`).
+
 ### Max/Min
 
 Example:
@@ -226,11 +242,28 @@ Returns the value of the given [Number Provider](https://minecraft.wiki/w/Loot_t
 
 ### Member Count
 
+Example:
+
 ```json
 {
     "type": "petrolpark:member_count"
 }
 ```
 
-No fields.
+No fields. Returns the number of members in the Team.
 
+### Member Reduction
+
+Example:
+
+```json
+{
+    "type": "petrolpark:member_reduction",
+    "value": {
+        "type": "petrolpark:experience_level"
+    },
+    "function": "petrolpark:mean"
+}
+```
+
+Applies an [Entity Number Provider] to all members of the team, then reduces them to a single value. `value` is the Entity Number Provider and `function` is the reduction --- an ID of a [Group Function Number Provider].
