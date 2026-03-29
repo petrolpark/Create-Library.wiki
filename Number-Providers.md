@@ -26,6 +26,7 @@ Example:
         "value": 2
     },
 }
+```
 
 Evaluates `condition`, which is a [Loot Item Condition](https://minecraft.wiki/w/Predicate), and returns `pass` or `fail` accordingly, where `pass` and `fail` are both other Number Providers.
 
