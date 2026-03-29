@@ -41,6 +41,7 @@ Additional implementations of vanilla's Number Providers used in Loot Tables and
 
 - [Item Stack Number Providers](Number-Providers#item-stack-number-providers)
 - [Entity Number Providers](Number-Providers#entity-number-providers)
+- [Team Number Providers](Number-Providers#team-number-providers)
 
 ## Recipes
 
