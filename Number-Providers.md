@@ -100,6 +100,22 @@ Returns the maximum (or minimum, with `"type": "petrolpark:min"`) of the return 
 
 Item Stack Number Providers generate numbers based on properties of the Item Stack. Whenever they are used, a valid Item Stack will be available in context, but be aware that this may be empty.
 
+### Flat
+
+Example:
+
+```json
+{
+    "type": "petrolpark:flat",
+    "value": {
+        "type": "minecraft:constant",
+        "value": 5.0
+    }
+}
+```
+
+Returns the value of the given [Number Provider](https://minecraft.wiki/w/Loot_table#Number_provider), ignoring the Item Stack entirely.
+
 ### Count
 
 Example:
@@ -132,6 +148,35 @@ Returns the level of the given Enchantment on the Item Stack. If the Item Stack 
 # Entity Number Providers
 
 Entity Number Providers generate numbers based off of properties of an Entity. Whenever they are used, a valid Entity will be available in context.
+
+### Flat
+
+Example:
+
+```json
+{
+    "type": "petrolpark:flat",
+    "value": {
+        "type": "minecraft:constant",
+        "value": 5.0
+    }
+}
+```
+
+Returns the value of the given [Number Provider](https://minecraft.wiki/w/Loot_table#Number_provider), ignoring the Entity entirely.
+
+### Attribute
+
+Example:
+
+```json
+{
+    "type": "petrolpark:attribute",
+    "attribute": "minecraft:movement_speed"
+}
+```
+
+Returns the Entity's value of the given [Attribute](https://minecraft.wiki/w/Attribute), or `0` if the Entity does not have that Attribute.
 
 ### Experience Level
 
