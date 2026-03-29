@@ -76,7 +76,7 @@ Gets the tool Item Stack available in the Loot Context and returns some value fr
 
 ## Group Function Number Providers
 
-This subset of Number Providers perform operations on lists of other Number Providers. They all have a field `values` which expects an array of other Number Providers (inline constant Number Providers are acceptable). Negative numbers work as expected.
+This subset of Number Providers perform operations on lists of other Number Providers. They all have a field `values` which expects an array of other Number Providers (inline constant Number Providers are acceptable, such as in all the examples given here). Negative numbers work as expected.
 
 ### Sum
 
