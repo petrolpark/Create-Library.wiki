@@ -1,4 +1,4 @@
-Vanilla Minecraft has an API that provides [Number Providers](https://minecraft.wiki/w/Loot_table#Number_provider), which are used in Loot Tables, Advancements and other data-driven systems to get numbers. This library provides a few new Number Providers, as well as expanding the system with [Item Stack Number Providers](#item-stack-number-providers) and [Entity Number Providers](#entity-number-providers), which are Number Providers parameterized with an Item Stack or Entity respectively. They are a numerical equivalent of [Predicates](https://minecraft.wiki/w/Predicate) (also called Loot Conditions).
+Vanilla Minecraft has an API that provides [Number Providers](https://minecraft.wiki/w/Loot_table#Number_provider), which are used in Loot Tables, Advancements and other data-driven systems to get numbers. This library provides a few new Number Providers, as well as expanding the system with [Item Stack Number Providers](#item-stack-number-providers), [Entity Number Providers](#entity-number-providers) and [Team Number Providers](#team-number-providers), which are Number Providers parameterized with an Item Stack or Entity respectively. They are a numerical equivalent of [Predicates](https://minecraft.wiki/w/Predicate) (also called Loot Conditions).
 
 ***
 
@@ -203,3 +203,9 @@ Example:
 ```
 
 Gets the Item in a slot of an Entity (if they have one) and gets some value from it. `slot` can be any of `mainhand`, `offhand`, `feet`, `legs`, `chest` or `head`. `value` must be an [Item Stack Number Provider](#item-stack-number-providers).
+
+***
+
+# Team Number Providers
+
+Team Number Providers generate numbers based on properties of a [Team](Teams). Whenever they are used, a valid Team will be available in context.
