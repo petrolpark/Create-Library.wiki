@@ -266,4 +266,4 @@ Example:
 }
 ```
 
-Applies an [Entity Number Provider] to all members of the team, then reduces them to a single value. `value` is the Entity Number Provider and `function` is the reduction --- an ID of a [Group Function Number Provider].
+Applies an [Entity Number Provider](#entity-number-provider) to all members of the team, then reduces them to a single value. `value` is the Entity Number Provider and `function` is the reduction --- an ID of a [Group Function Number Provider](#group-function-number-provider).
