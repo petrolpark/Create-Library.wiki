@@ -2,6 +2,33 @@ Vanilla Minecraft has an API that provides [Number Providers](https://minecraft.
 
 ***
 
+### Conditional
+
+Example:
+
+```json
+{
+    "type": "petrolpark:conditional",
+    "condition": {
+        "type": "minecraft:match_tool",
+        "predicate": {
+            "items": [
+                "minecraft:diamond_sword"
+            ]
+        }
+    },
+    "pass": {
+        "type": "minecraft:constant",
+        "value": 0
+    },
+    "fail": {
+        "type": "minecraft:constant",
+        "value": 2
+    },
+}
+
+Evaluates `condition`, which is a [Loot Item Condition](https://minecraft.wiki/w/Predicate), and returns `pass` or `fail` accordingly, where `pass` and `fail` are both other Number Providers.
+
 ### Context Entity Property
 
 Example:
@@ -21,6 +48,8 @@ Targets an entity available in the Loot Context and returns some value from them
 - `killer` - Loot Context Param: `minecraft:killer_entity`. The entity which killed the entity that died (if this is a mob loot table)
 - `direct_killer` - Loot Context Param: `minecraft:direct_killer_entity`. The direct entity that killed this entity (for example, `direct_killer` might be an Arrow Entity where `killer` was the Player that shot it)
 - `killer_player` - Loot Context Param: `minecraft:last_damage_player`. The last player to do damage to this entity.
+- A *namespaced* ID of a `LootContextParam<Entity>`, including any of those listed above (such as `petrolpark:customer_entity`).
+
 Make sure you consult the Minecraft code to know which Loot Parameter corresponds to which entity in each circumstance.
 
  `value` must be an [Entity Number Provider](#entity-number-providers).
