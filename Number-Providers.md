@@ -1,5 +1,7 @@
 Vanilla Minecraft has an API that provides [Number Providers](https://minecraft.wiki/w/Loot_table#Number_provider), which are used in Loot Tables, Advancements and other data-driven systems to get numbers. This library provides a few new Number Providers, as well as expanding the system with [Item Stack Number Providers](#item-stack-number-providers), [Entity Number Providers](#entity-number-providers) and [Team Number Providers](#team-number-providers), which are Number Providers parameterized with an Item Stack or Entity respectively. They are a numerical equivalent of [Predicates](https://minecraft.wiki/w/Predicate) (also called Loot Conditions).
 
+This is a list of Number Providers (including Item Stack, Entity and Team Number Providers) added by the library. More comprehensive documentation of each can be found in the JavaDocs.
+
 ***
 
 ### Conditional
