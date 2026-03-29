@@ -39,8 +39,8 @@ Levelable "Shops" shared between [[Teams]] giving [[Rewards]] for randomly-gener
 ### [[Number Providers]]
 Additional implementations of vanilla's Number Providers used in Loot Tables and Advancements
 
-- [Item Stack Number Providers](Number-Providers#entity-number-providers)
-- [Entity Number Providers]
+- [Item Stack Number Providers](Number-Providers#item-stack-number-providers)
+- [Entity Number Providers](Number-Providers#entity-number-providers)
 
 ## Recipes
 
