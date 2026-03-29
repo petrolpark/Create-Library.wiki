@@ -25,8 +25,6 @@ Make sure you consult the Minecraft code to know which Loot Parameter correspond
 
  `value` must be an [Entity Number Provider](#entity-number-providers).
 
-***
-
 ### Tool Property
 
 Example:
@@ -209,3 +207,30 @@ Gets the Item in a slot of an Entity (if they have one) and gets some value from
 # Team Number Providers
 
 Team Number Providers generate numbers based on properties of a [Team](Teams). Whenever they are used, a valid Team will be available in context.
+
+### Flat
+
+Example:
+
+```json
+{
+    "type": "petrolpark:flat",
+    "value": {
+        "type": "minecraft:constant",
+        "value": 5.0
+    }
+}
+```
+
+Returns the value of the given [Number Provider](https://minecraft.wiki/w/Loot_table#Number_provider), ignoring the Team entirely.
+
+### Member Count
+
+```json
+{
+    "type": "petrolpark:member_count"
+}
+```
+
+No fields.
+
