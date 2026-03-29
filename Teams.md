@@ -26,7 +26,7 @@ You must extend `ITeam` and `ITeam.Provider`, the latter of which has a `ITeam.P
 
 You must also manually store Teams' Data Components. Obviously the built-in implementations are a good indication of how this should be done.
 
-To let the game know if a Player is a member of your custom Team implementation, subscribe to `GatherTeamProvidersEvent` and add all `ITeam.Provider`s of your custom implementation that refer to Teams of which the Player is a member.
+To let the game know if a Player is a member of your custom Team implementation, subscribe to `GatherTeamProvidersEvent` and add *all* `ITeam.Provider`s of your custom implementation that refer to Teams of which the Player is a member.
 
 # Teams in Data Contexts
 
