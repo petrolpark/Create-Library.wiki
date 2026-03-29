@@ -23,10 +23,7 @@ Example:
         "type": "minecraft:constant",
         "value": 0
     },
-    "fail": {
-        "type": "minecraft:constant",
-        "value": 2
-    },
+    "fail": 2,
 }
 ```
 
@@ -71,6 +68,50 @@ Example:
 ```
 
 Gets the tool Item Stack available in the Loot Context and returns some value from them. `value` must be an [Item Stack Number Provider](#item-stack-number-providers). Note that the `minecraft:tool` Loot Context Param is not available in some Loot Contexts (such as when an entity is killed, for which you might want to use a [Context Entity Property](#context-entity-property) Provider with an [Equipment Property](#equipment-property) Provider to get the mainhand weapon).
+
+### Polynomial
+
+Example:
+
+```json
+{
+    "type": "polynomial",
+    "value": {
+        "type": "minecraft:constant",
+        "value": 2.7
+    }
+    "coefficients": [
+        0.0,
+        1.0,
+        {
+           "type": "minecraft:uniform",
+           "min": 0.2
+           "max": 0.7
+        }
+    ]
+}
+```
+
+Returns the evaluation of a polynomial where `value`, a Number Provider, is the "x" and the entries of `coefficients`, a list of Number Providers, are the ordered coefficients including the constant.
+
+### Sigmoid
+
+Example:
+
+```json
+{
+    "type": "petrolpark:sigmoid",
+    "shallowness": 0.1,
+    "midpoint": 0,
+    "value": {
+       "minecraft:uniform",
+       "min": 0.0,
+       "max": 8.0
+    }
+}
+```
+
+Returns `1 / (1 + exp((midpoint - value) / shallowness))`, where all three fields are Number Providers. In this example the first two are using inline definitions.
 
 ***
 
@@ -191,7 +232,7 @@ Returns the level of the given Enchantment on the Item Stack. If the Item Stack 
 
 # Entity Number Providers
 
-Entity Number Providers generate numbers based off of properties of an Entity. Whenever they are used, a valid Entity will be available in context.
+Entity Number Providers generate numbers based off of properties of an Entity. Whenever they are used, a valid Entity will be available.
 
 ### Flat
 
