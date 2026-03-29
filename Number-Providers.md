@@ -48,7 +48,7 @@ Gets the tool Item Stack available in the Loot Context and returns some value fr
 
 This subset of Number Providers perform operations on lists of other Number Providers. They all have a field `values` which expects an array of other Number Providers (inline constant Number Providers are acceptable). Negative numbers work as expected.
 
-## Sum
+### Sum
 
 Example:
 
@@ -64,7 +64,7 @@ Example:
 
 Returns the sum of the return result of all Number Providers in the list (this example: `3.0`).
 
-## Product
+### Product
 
 Example:
 
@@ -80,7 +80,7 @@ Example:
 
 Returns the product of the return result of all Number Providers in the list (this example: `2.0`).
 
-## Max/Min
+### Max/Min
 
 Example:
 
@@ -127,8 +127,6 @@ Example:
 ```
 
 No fields. Returns the count of the Item Stack.
-
-***
 
 ### Enchantment
 
@@ -189,8 +187,6 @@ Example:
 ```
 
 No fields. Returns the Experience Level of the Entity if they are a Player, or `0` otherwise.
-
-***
 
 ### Equipment Property
 
