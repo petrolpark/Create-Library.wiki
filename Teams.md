@@ -22,7 +22,11 @@ Vanilla Scoreboard Teams count as (Petrolpark) Teams. Like for all (Petrolpark) 
 
 # Custom Implementations
 
-You must extend `ITeam` and `ITeam.Provider`. `ITeam.Provider` must contain enough information to uniquely identify the Team. You must also manually store Teams' Data Components. Obviously the built-in implementations are a good indication of how this should be done.
+You must extend `ITeam` and `ITeam.Provider`, the latter of which has a `ITeam.ProviderType` "Serializer Type" object (like used for [[Number Providers]], Loot Table entries etc.) that must be registered to the `petrolpark:team_provider_types` registry. `ITeam.Provider` must contain enough information to uniquely identify the Team.
+
+You must also manually store Teams' Data Components. Obviously the built-in implementations are a good indication of how this should be done.
+
+To let the game know if a Player is a member of your custom Team implementation, subscribe to `GatherTeamProvidersEvent` and add all `ITeam.Provider`s of your custom implementation that refer to Teams of which the Player is a member.
 
 # Teams in Data Contexts
 
