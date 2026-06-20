@@ -4,11 +4,11 @@
 
 # API Reference
 
-### [[Contamination]]
-Flags than can be applied to Item Stacks and other objects and will propagate through crafting
+### [[Flags]]
+Can be applied to Item Stacks and other objects and will propagate through crafting
 
-- [Defining Contaminants](Contamination#defining-contaminants)
-- [Child Contaminants](https://github.com/petrolpark/Create-Library/wiki/Child-Contaminants)
+- [Defining Flags](Flaags#defining-flags)
+- [Child Flags](https://github.com/petrolpark/Create-Library/wiki/Child-Flags)
 
 ### [[Item Decay]]
 Timers that can be attached to Item Stacks to modify them after a given time, no matter what Inventory they are in
