@@ -4,7 +4,7 @@ This Library introduces an API for **Flags**. This allows various objects (most 
 
 - **Flag** - A property a flaggable object can have. These are of the class `Flag`.
 - **FlagPole** - The set of all Flags possessed by an Item (or other object). Every Item Stack has a unique FlagPole, but they can share Flags. These implement the interface `IFlagPole`.
-- **Flaggable** - The whole class of objects that can have FlagPoles. This library supplies two main FlagPoles: Items and Fluids.
+- **Flaggable** - The whole class of objects that can have FlagPoles. This library supplies two main Flaggables: Items and Fluids.
 
 ## Flagged Items
 
