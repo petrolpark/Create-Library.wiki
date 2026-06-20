@@ -95,9 +95,4 @@ You must also add the following entries to your language files (unless your Flag
  "contaminant.yourmodid.your_flag.absent": "Doesn't have my Flag"
 ```
 
-~~You can add Items to two Tags relating to your Contaminant:
-
-- `yourmodid:flag/your_flag/intrinsic` will cause all Item Stacks of that Item to always have the Flag no matter how they are created. They can be propagated as usual.
-- `yourmodid:flag/your_flag/show_if_absent` will cause the tooltip not to render if an Item Stack has the Flag, but to render the `.absent` tooltip to render if it does *not* have it.
-
-If you add the Flag itself to the Tag `petrolpark:hidden`, the tooltip will not show in either case.~~
+TODO absent and intrinsic flags
