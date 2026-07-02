@@ -7,8 +7,8 @@
 ### [[Flags]]
 Can be applied to item stacks and other objects and will propagate through crafting
 
-- [Defining Flags](Flaags#defining-flags)
-- [Child Flags](https://github.com/petrolpark/Create-Library/wiki/Child-Flags)
+- [Defining Flags](Flags#defining-flags)
+- [[Child Flags]]
 
 ### [[Item Decay]]
 Timers that can be attached to item stacks to modify them after a given time, no matter what inventory they are in
