@@ -64,7 +64,7 @@ For your Wooden Item to be placeable, the type of wood must be stored, so it mus
 2. Supply the wood to the model
 3. Confer the wood type to the item when the block is broken
 
-This is done for you if you extend [`WoodenBlockEntity`](..blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/item/wooden/WoodenBlockEntity.java) and include the appropriate function in the [loot table file](https://minecraft.wiki/w/Loot_table):
+This is done for you if you extend [`WoodenBlockEntity`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/item/wooden/WoodenBlockEntity.java) and include the appropriate function in the [loot table file](https://minecraft.wiki/w/Loot_table):
 
 ```json
 {
