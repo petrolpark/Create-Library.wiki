@@ -102,7 +102,7 @@ Flags belong to the `petrolpark:flag` data [Registry](https://docs.neoforged.net
 
   For example, if the preservation proportion is `0.5`, then crafting an Iron Ingot out of 4 flagged and 5 unflagged Iron Nuggets will produce an unflagged Ingot, but 5 flagged Nuggets (or greater) will produce a flagged Ingot. This count only includes flaggable items (e.g. not `BlockItem`s), and does not care about the individual input items, only the total number.
 
-  `preservation_proportion: 0.0` will mean any flagged inputs at all will produce a flagged output.
+  `preservation_proportion: 0.0` will mean any flagged inputs at all will produce a flagged output. There still has to be at least one---it won't just apply to every item crafted.
 
 - `color` is the color (as a 6-digit hexadecimal color code converted to denary) of the tooltip that renders when an Item Stack has the Flag.
 
