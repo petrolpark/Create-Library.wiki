@@ -7,8 +7,8 @@ Vanilla Minecraft already has a system of [Tags](http://minecraft.wiki/w/Tag), w
 |              | Tags | Flags |
 |:------------:|------|-------|
 | Scope | Any registered "definition" object, e.g. `Item` and `Fluid` | Some "instance" objects. Built-in implementations are for `ItemStack`, `FluidStack` and certain `BlockEntity`s |
-| Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, commands, in loot tables, etc.) |
-| Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#defining-flags) Flags and so their `ItemStack`s are always flagged, Flags propagate through crafting and depend on how the `ItemStack` is obtained |
+| Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, by commands, in loot tables, etc.) |
+| Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#defining-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
 
 ### Definitions
 
