@@ -68,9 +68,18 @@ flagPole.unflag(myFlag);
 
 ## Using Flags in Datapacks
 
-FlagPoles can also be accessed in data-driven resources like Loot Tables, Advancements and Recipes.
+FlagPoles can also be accessed in data-driven resources like Loot Tables, Advancements and Recipes:
 
-TODO
+Checking Flags:
+
+- Ingredient TODO
+- ItemPredicate TODO
+
+Modifying Flags:
+
+- LootItemFunction TODO
+- GlobalLootModifier TODO
+- The `/petrolpark flag <entities> <flag>` command adds the Flag to the item held in the main hand of targeted entities
 
 ## Defining Flags
 
