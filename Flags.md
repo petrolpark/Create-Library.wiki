@@ -2,14 +2,14 @@ This Library introduces an API for **Flags**. This allows various objects (most 
 
 ### Tags vs Flags
 
-Vanilla Minecraft already has a system of [Tags](http://minecraft.wiki/w/Tag), which are easily confused but differ in several key ways:
+Vanilla Minecraft already has a system of [tags](http://minecraft.wiki/w/Tag), which are easily confused but differ in several key ways:
 
 |              | Tags | Flags |
 |:------------:|------|-------|
 | Origin | Vanilla Minecraft | This Library |
 | Scope | Any registered "definition" object, e.g. `Item` and `Fluid` | Some "instance" objects. Built-in implementations are for `ItemStack`, `FluidStack` and certain `BlockEntity`s |
 | Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, by commands, in loot tables, etc.) |
-| Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#intrinsic-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
+| Perpetuation | `ItemStack`s of `Item`s (for example) have the same tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#intrinsic-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
 | Appearance | Generally not shown to the player except in advanced tooltips and JEI. It is possible but not mandatory to define a name (which is separate from the internal ID) | Shown in the tooltips of item stacks and names of fluid stacks. A defined name and color are encouraged |
 
 ### Definitions
@@ -38,7 +38,9 @@ It is strongly recommended that if you are developing a mod with this Library as
 ItemFlagPole.propagate(streamOfMyInputStacks, outputStack);
 ```
 
-This exact thing is done numerous times in the Library's code. See `CraftingMenuMixin` and `AbstractCookingRecipeMixin` for examples. You should also trigger [[Item Decay]] at these points.
+There are slightly different versions of this method available in the [IFlagPole](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/IFlagPole.java) class, including for mixtures of items and fluids.
+
+This exact thing is done numerous times in the Library's code. See [`CraftingMenuMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/CraftingMenuMixin) and [`AbstractCookingRecipeMixin`]../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/AbstractCookingRecipeMixin) for examples. You should also trigger [[Item Decay]] at these points.
 
 ## Using Flags in Code
 
@@ -48,7 +50,7 @@ You can obtain the FlagPole of an object with the static method:
 IFlagPole.get(Object);
 ```
 
-However, there are faster methods for if you know the type of the object:
+However, there are faster methods which are encouraged if you know the type of the object:
 
 ```java
 ItemFlagPole.get(ItemStack);
@@ -56,7 +58,7 @@ ItemFlagPole.get(ItemStack);
 FluidFlagPole.get(FluidStack);
 ```
 
-Once you have a FlagPole, the methods to add and remove Flags are fairly obvious:
+Once you have a FlagPole, the methods to add and remove Flags are fairly self-explanatory, and are explained in more detail in the javadocs:
 
 ```java
 IFlagPole<?, ?> contamination = ItemFlagPole.get(stack); // Get the FlagPole of some ItemStack
@@ -120,4 +122,4 @@ You must also add the following entries to your language files (unless your Flag
 
 ## Intrinsic Flags
 
-It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting; otherwise you should use a [Tag](http://minecraft.wiki/w/Tag) instead of a Flag. 
+It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting; otherwise you should use a [tag](http://minecraft.wiki/w/Tag) instead of a Flag. 
