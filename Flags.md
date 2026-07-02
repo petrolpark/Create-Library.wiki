@@ -146,8 +146,11 @@ data
     └── tags
         ├── fluid
         |   └── flaggable.json
-        └── item
-            └── flaggable.json
+        ├── item
+        |   └── flaggable.json
+        └── petrolpark
+            └── flag
+                └── hidden.json
 ```
 
 While the actual values of `examplemod` and `my_flag_X` will obviously depend on your mod, references to the `petrolpark` mod ID in this structure cannot be changed.
