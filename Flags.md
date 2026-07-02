@@ -1,4 +1,4 @@
-This Library introduces an API for **Flags**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Flags**. These are simple things that these flaggable objects either do or do not possess. A key feature of these Contaminants is that they are preserved when crafting with Items.
+This Library introduces an API for **Flags**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Flags**. These are simple things that these flaggable objects either do or do not possess. A key feature of these Flags is that they are preserved when crafting with Items.
 
 ### Definitions as used in the API
 
