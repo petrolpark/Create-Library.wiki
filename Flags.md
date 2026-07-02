@@ -2,7 +2,7 @@ This Library introduces an API for **Flags**. This allows various objects (most 
 
 ### Tags vs Flags
 
-Vanilla Minecraft already has a system of [tags](http://minecraft.wiki/w/Tag), which are easily confused but differ in several key ways:
+Vanilla Minecraft already has a system called "[tags](http://minecraft.wiki/w/Tag)", which are easily confused but differ in several key ways:
 
 |              | Tags | Flags |
 |:------------:|------|-------|
