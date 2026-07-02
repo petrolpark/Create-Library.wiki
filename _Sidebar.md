@@ -5,39 +5,39 @@
 # API Reference
 
 ### [[Flags]]
-Can be applied to Item Stacks and other objects and will propagate through crafting
+Can be applied to item stacks and other objects and will propagate through crafting
 
 - [Defining Flags](Flaags#defining-flags)
 - [Child Flags](https://github.com/petrolpark/Create-Library/wiki/Child-Flags)
 
 ### [[Item Decay]]
-Timers that can be attached to Item Stacks to modify them after a given time, no matter what Inventory they are in
+Timers that can be attached to item stacks to modify them after a given time, no matter what inventory they are in
 
 ### [[Teams]]
-A way for mods to detect groupings of Players and store information on these groupings
+A way for mods to detect groupings of players and store information on these groupings
 
 ### [[Wishes]]
-Manipulation of Loot Table randomness and other RNG to give desired Items
+Manipulation of loot table randomness and other RNG to give desired items
 
 ### [[Extended Inventory]]
-Additional inventory and hotbar slots for the Player
+Additional inventory and hotbar slots for the player
 
 ### [[Wooden Items]]
-Blocks and Items that have variants craftable from any mod's wood
+Blocks and items that have variants craftable from any mod's wood
 
 ## Loot and Data
 
 ### [[Loot Table Modifications]]
-Data-driven modifications to existing Loot Tables with greater versatility than NeoForge Global Loot Modifiers
+Data-driven modifications to existing loot tables with greater versatility than NeoForge's `GlobalLootModifier`s
 
 ### [[Rewards]]
-Data-driven changes to the world (give Items, XP, unlock Villager Trades)
+Data-driven changes to the world (give items, XP, unlock villager trades)
 
-### [[Shops]]
-Levelable "Shops" shared between [[Teams]] giving [[Rewards]] for randomly-generated Item requests
+### [[Restaurants]]
+Levelable "Restaurants" shared between [[Teams]] giving [[Rewards]] for randomly-generated item requests
 
 ### [[Number Providers]]
-Additional implementations of vanilla's Number Providers used in Loot Tables and Advancements
+Additional implementations of vanilla's number providers used in loot tables, advancements, etc.
 
 - [Item Stack Number Providers](Number-Providers#item-stack-number-providers)
 - [Entity Number Providers](Number-Providers#entity-number-providers)
@@ -46,16 +46,16 @@ Additional implementations of vanilla's Number Providers used in Loot Tables and
 ## Recipes
 
 ### [[Advanced Ingredients]]
-Extension of NeoForge Ingredients to include descriptions and [Loot Table forcing](https://github.com/petrolpark/Create-Library/wiki/Wishes)
+Extension of NeoForge's ingredients to include descriptions and [loot table forcing](https://github.com/petrolpark/Create-Library/wiki/Wishes)
 
 ### [[Item Compression]]
-Work with automatically-detected "compression" Recipes (e.g. Nuggets <-> Ingots <-> Blocks)
+Work with automatically-detected "compression" Recipes (e.g. nuggets <-> ingots <-> blocks)
 
 ### ~~[[Recycling]]~~ (page under construction)
 Balanced and versatile "uncrafting" API
 
 ### [[Recipe Books]]
-Gating Recipes for vanilla and modded Items behind Item unlocks
+Gating Recipes for vanilla and modded items behind item unlocks
 
 # Changelogs
 
