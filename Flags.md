@@ -144,6 +144,8 @@ data
     |       ├── intrinsic_flags.json
     |       └── shown_if_absent_flags.json
     └── tags
+        ├── block_entity_type
+        |   └── flaggable_kinetic.json
         ├── fluid
         |   └── flaggable.json
         ├── item
