@@ -126,6 +126,8 @@ It may be your wish that all stacks of a particular item (or all fluid stacks of
 
 ## Datapack Structure
 
+If you touch on all of the datapack objects referenced in this article, then the datapack will contain this structure:
+
 ```
 data
 ├── examplemod
@@ -148,3 +150,4 @@ data
             └── flaggable.json
 ```
 
+While the actual values of `examplemod` and `my_flag_X` will obviously depend on your mod, references to the `petrolpark` mod ID in this structure cannot be changed.
