@@ -129,10 +129,10 @@ It may be your wish that all stacks of a particular item (or all fluid stacks of
 ```
 data
 ├── examplemod
-|   ├── petrolpark
-|   |   └── flag
-|   |       ├── my_flag_1.json
-|   |       └── my_flag_2.json
+|   └── petrolpark
+|       └── flag
+|           ├── my_flag_1.json
+|           └── my_flag_2.json
 └── petrolpark
     ├── data_maps
     |   ├── fluid
