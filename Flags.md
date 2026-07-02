@@ -109,9 +109,9 @@ Flags belong to the `petrolpark:flag` data [Registry](https://docs.neoforged.net
 
 - `color` is the color (as a 6-digit hexadecimal color code converted to denary) of the tooltip that renders when an Item Stack has the Flag.
 
-- `absent_color` is the color of the tooltip that renders when an Item Stack does not have a Flag. Note you will only see this tooltip if the Item belongs to the Tag `yourmodid:flag/your_flag/show_if_absent`.
+- `absent_color` is the color of the tooltip that renders when an item stack does not have a Flag. Note you will only see this tooltip if the item includes the Flag in the item data map `petrolpark:shown_if_absent_flags`.
 
-- `children` is a list of [[Child Flags]] IDs. It can be empty.
+- `children` is a list of [[child Flags]] IDs. It can be empty.
 
 You must also add the following entries to your language files (unless your Flag is Tagged `petrolpark:hidden`):
 
@@ -123,3 +123,26 @@ You must also add the following entries to your language files (unless your Flag
 ## Intrinsic Flags
 
 It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting items that do not intrinsically have that Flag; otherwise you should use a [tag](http://minecraft.wiki/w/Tag) instead of a Flag. You can define intrinsic Flags for items and fluids in the corresponding [data maps](https://docs.neoforged.net/docs/resources/server/datamaps/), both with ID `petrolpark:intrinsic_flags`.
+
+## Datapack Structure
+
+```
+data
+├── examplemod
+|   ├── petrolpark
+|   |   └── flag
+|   |       ├── my_flag_1.json
+|   |       └── my_flag_2.json
+└── petrolpark
+    ├── data_maps
+    |   ├── fluid
+    |   |
+    |   └── item
+    |
+    └── tags
+        ├── fluid
+        |   └── flaggable.json
+        └── item
+            └── flaggable.json
+```
+
