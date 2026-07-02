@@ -1,0 +1,3 @@
+This Library provides a mechanic inspired by [Factorio's "spoilage"](https://wiki.factorio.com/Spoilage_mechanics), wherein items can transform after a set amount of time, either changing into another item or having its components modified somehow.
+
+Rather than checking items every tick, which is slow and isn't guaranteed to work as other mods' implementations of inventories and containers don't necessarily supply a tick method, this Library stores the time in ticks when an item stack will decay and applies it whenever the item is accessed (through some rather intrusive mixins).
