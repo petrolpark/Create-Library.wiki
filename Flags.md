@@ -1,4 +1,4 @@
-This Library introduces an API for **Flags**. This allows various objects (most prevalently items, but also fluids, entities and some block entities) to have things called **Flags**. Flaggable objects (like item stacks and fluid stacks) either do or do not possess a given flag. A key feature of these Flags is that they are preserved when crafting.
+This Library introduces an API for **Flags**. This allows various objects (most prevalently items, but also fluids, entities and some block entities) to have things called **Flags**. Flaggable objects (like item stacks and fluid stacks) either do or do not possess a given Flag. A key feature of these Flags is that they are preserved when crafting.
 
 ### Tags vs Flags
 
@@ -122,4 +122,4 @@ You must also add the following entries to your language files (unless your Flag
 
 ## Intrinsic Flags
 
-It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting; otherwise you should use a [tag](http://minecraft.wiki/w/Tag) instead of a Flag. 
+It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting items that do not intrinsically have that Flag; otherwise you should use a [tag](http://minecraft.wiki/w/Tag) instead of a Flag. You can define intrinsic Flags for items and fluids in the corresponding [data maps](https://docs.neoforged.net/docs/resources/server/datamaps/), both with ID `petrolpark:intrinsic_flags`.
