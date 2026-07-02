@@ -22,11 +22,11 @@ Vanilla Scoreboard Teams count as (Petrolpark) Teams. Like for all (Petrolpark) 
 
 # Custom Implementations
 
-You must extend `ITeam` and `ITeam.Provider`, the latter of which has a `ITeam.ProviderType` "serializer type" object (like used for [[Number Providers]], Loot Table entries etc.) that must be registered to the `petrolpark:team_provider_types` registry. `ITeam.Provider` must contain enough information to uniquely identify the Team.
+You must extend [`ITeam`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/ITeam.java) and [`ITeam.Provider`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/ITeam.java), the latter of which has a `ITeam.ProviderType` "serializer type" object (like used for [[Number Providers]], Loot Table entries etc.) that must be registered to the `petrolpark:team_provider_types` registry. `ITeam.Provider` must contain enough information to uniquely identify the Team.
 
 You must also manually store Teams' Data Components. Obviously the built-in implementations are a good indication of how this should be done.
 
-To let the game know if a player is a member of your custom Team implementation, subscribe to [`GatherTeamProvidersEvent`](..blob/1.21.1/scr/main/java/petrolpark/mc/library/core/world/entity/player/team/GatherTeamProvidersEvent.java) and add *all* `ITeam.Provider`s of your custom implementation that refer to Teams of which the player is a member.
+To let the game know if a player is a member of your custom Team implementation, subscribe to [`GatherTeamProvidersEvent`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/GatherTeamProvidersEvent.java) and add *all* `ITeam.Provider`s of your custom implementation that refer to Teams of which the player is a member.
 
 # Teams in Data Contexts
 
