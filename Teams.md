@@ -30,4 +30,4 @@ To let the game know if a player is a member of your custom Team implementation,
 
 # Teams in Data Contexts
 
-Teams can be accessed in "data" contexts (e.g. advancements, loot tables, [[Shops]]). The Library adds a `LootContextParam`, `petrolpark:team`, which is an `ITeam` object, which is available in certain data contexts (mainly [[Shops]]). Information about Teams can be accessed with [Team Number Providers](Number-Providers#team-number-providers).
+Teams can be accessed in "data" contexts (e.g. advancements, loot tables, [[Restaurants]]). The Library adds a `LootContextParam`, `petrolpark:team`, which is an `ITeam` object, which is available in certain data contexts (mainly [[Restaurants]]). Information about Teams can be accessed with [Team number providers](Number-Providers#team-number-providers).
