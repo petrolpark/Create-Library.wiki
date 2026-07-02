@@ -26,11 +26,11 @@ The primary use of Flags are with item stacks, as these are the things players c
 
 You can make an item flaggable by adding it to the item tag `petrolpark:flaggable`. But if you are applying this to `BlockItem`s, getting them to actually remember their FlagPoles when placed must be done in code, usually by storing the FlagPole in a Block Entity associated with the Block. You can use the class [`GenericFlagPole`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/GenericFlagPole.java) for this, which has the necessary serialization functions.
 
-If you are making a Create add-on, add a [`FlagPoleBehaviour`](../blob/1.21.1/src/main/java/petrolpark/mc/library/compat/create/core/world/block/entity/behaviour/FlagPoleBehaviour.java) to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:contaminable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/contaminable_kinetic`).
+If you are making a Create add-on, add a [`FlagPoleBehaviour`](../blob/1.21.1/src/main/java/petrolpark/mc/library/compat/create/core/world/block/entity/behaviour/FlagPoleBehaviour.java) to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:flaggable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/flaggable_kinetic`).
 
 ### Recipes
 
-By default, Flags are propagated according to each Contaminant's [`preservation_proportion`](#defining-flags) for a variety of vanilla and Create processes like Crafting, Smelting, Brewing, Milling and Mixing (to name a few). These can be configured more or less individually in the Library's per-world configs.
+By default, Flags are propagated according to each Flag's [`preservation_proportion`](#defining-flags) for a variety of vanilla and Create processes like Crafting, Smelting, Brewing, Milling and Mixing (to name a few). These can be configured more or less individually in the Library's per-world configs.
 
 It is strongly recommended that if you are developing a mod with this Library as a strict dependent that you propagate Flags in your mod's Recipes whenever they are crafted. This can be as simple as calling the following:
 
@@ -61,7 +61,7 @@ FluidFlagPole.get(FluidStack);
 Once you have a FlagPole, the methods to add and remove Flags are fairly self-explanatory, but are explained in more detail in the javadocs:
 
 ```java
-IFlagPole<?, ?> contamination = ItemFlagPole.get(stack); // Get the FlagPole of some ItemStack
+IFlagPole<?, ?> flagPole = ItemFlagPole.get(stack); // Get the FlagPole of some ItemStack
 
 flagPole.flag(myFlag);
 
