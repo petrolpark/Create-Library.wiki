@@ -115,6 +115,8 @@ Flags (as defined above) are data-driven objects, meaning they can be added by d
    "b": 85
   }
   ```
+  
+  `r`, `g` and `b` can be integers from `0` to `255` or reals from `0.0` to `1.0`, as long as they all match.
 
 - `absent_color` is the color of the tooltip that renders when an item stack does not have a Flag, specified in the same format as `color`. Note you will only see this tooltip if the item includes the Flag in the item data map `petrolpark:shown_if_absent_flags`.
 
