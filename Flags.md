@@ -16,7 +16,7 @@ Vanilla Minecraft already has a system of [Tags](http://minecraft.wiki/w/Tag), w
 
 When these words are capitalized in this Wiki and in the JavaDocs, they refer to these definitions:
 
-- **Flag** - A property a flaggable object can have. These are of the class [`Flag`](../blob/main/src/main/java/petrolpark/mc/library/core/flags/Flag.java).
+- **Flag** - A property a flaggable object can have. These are of the class [`Flag`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/Flag.java).
 - **FlagPole** - The set of all Flags possessed by an Item (or other object). Every Item Stack has a unique FlagPole, but they can share Flags. These implement the interface `IFlagPole`.
 - **Flaggable** - The whole class of objects that can have FlagPoles. This library supplies two main Flaggables: Items and Fluids.
 
