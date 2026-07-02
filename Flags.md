@@ -105,11 +105,20 @@ Flags (as defined above) are data-driven objects, meaning they can be added by d
 
   `preservation_proportion: 0.0` will mean any flagged inputs at all will produce a flagged output. There still has to be at least one---it won't just apply to every item crafted.
 
-- `color` is the color (as a 6-digit hexadecimal color code converted to denary) of the tooltip that renders when an Item Stack has the Flag.
+- `color` is the color of the tooltip that renders when an Item Stack has the Flag. This can either be as an (A)RGB color code converted to denary (as above), or an object specifying the fields individually. These are equivalent:
 
-- `absent_color` is the color of the tooltip that renders when an item stack does not have a Flag. Note you will only see this tooltip if the item includes the Flag in the item data map `petrolpark:shown_if_absent_flags`.
+  ```json
+  "color": 5635925,
+  "color": {
+   "r": 85,
+   "g": 255,
+   "b": 85
+  }
+  ```
 
-- `children` is a list of [[child Flags]] IDs. It can be empty.
+- `absent_color` is the color of the tooltip that renders when an item stack does not have a Flag, specified in the same format as `color`. Note you will only see this tooltip if the item includes the Flag in the item data map `petrolpark:shown_if_absent_flags`.
+
+- `children` is a list of [[child Flags]] IDs. It can be empty, or just not supplied at all in which case it will default to empty.
 
 You must also add the following entries to your language files (unless your Flag is tagged`petrolpark:hidden`), where `examplemod` and `my_flag` of course match the namespace and file location of your Flag:
 
