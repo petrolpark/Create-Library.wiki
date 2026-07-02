@@ -26,7 +26,7 @@ The primary use of Flags are with item stacks, as these are the things players c
 
 You can make an item flaggable by adding it to the item tag `petrolpark:flaggable`. But if you are applying this to `BlockItem`s, getting them to actually remember their FlagPoles when placed must be done in code, usually by storing the FlagPole in a Block Entity associated with the Block. You can use the class [`GenericFlagPole`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/GenericFlagPole.java) for this, which has the necessary serialization functions.
 
-If you are making a Create add-on, add a [`FlagPoleBehaviour`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/FlagPoleBehaviour.java) to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:contaminable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/contaminable_kinetic`).
+If you are making a Create add-on, add a [`FlagPoleBehaviour`](../blob/1.21.1/src/main/java/petrolpark/mc/library/compat/create/core/world/block/entity/behaviour/FlagPoleBehaviour.java) to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:contaminable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/contaminable_kinetic`).
 
 ### Recipes
 
