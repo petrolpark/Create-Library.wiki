@@ -1,6 +1,18 @@
 This Library introduces an API for **Flags**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Flags**. These are simple things that these flaggable objects either do or do not possess. A key feature of these Flags is that they are preserved when crafting with Items.
 
-### Definitions as used in the API
+### Tags vs Flags
+
+Vanilla Minecraft already has a system of [Tags](http://minecraft.wiki/w/Tag), which are easily confused but differ in several key ways:
+
+|              | Tags | Flags |
+|:------------:|------|-------|
+| Scope | Any registered "definition" object, e.g. `Item` and `Fluid` | Some "instance" objects. Built-in implementations are for `ItemStack`, `FluidStack` and certain `BlockEntity`s |
+| Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, commands, in loot tables, etc.) |
+| Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#defining-flags) Flags and so their `ItemStack`s are always flagged, Flags propagate through crafting and depend on how the `ItemStack` is obtained |
+
+### Definitions
+
+When these words are capitalized in this Wiki and in the JavaDocs, they refer to these definitions:
 
 - **Flag** - A property a flaggable object can have. These are of the class `Flag`.
 - **FlagPole** - The set of all Flags possessed by an Item (or other object). Every Item Stack has a unique FlagPole, but they can share Flags. These implement the interface `IFlagPole`.
