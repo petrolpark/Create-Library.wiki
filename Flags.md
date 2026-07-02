@@ -24,9 +24,9 @@ When these words are capitalized in this Wiki and in the JavaDocs, they refer to
 
 The primary use of Flags are with item stacks, as these are the things players craft with the most. By default, the only items marked as flaggable are most vanilla non-`BlockItem`s, but the system is abstract and can be applied to any item. Items which can be placed as blocks cannot be flagged (easily) as FlagPoles are stored in item stacks' [Components](https://docs.neoforged.net/docs/items/datacomponents/) and these are not preserved when blocks are placed.
 
-You can make an item flaggable by adding it to the Item Tag `petrolpark:flaggable`. But if you are applying this to `BlockItem`s, getting them to actually remember their FlagPoles when placed must be done in code, usually by storing the FlagPole in a Block Entity associated with the Block. You can use the class `GenericFlagPole` for this.
+You can make an item flaggable by adding it to the item tag `petrolpark:flaggable`. But if you are applying this to `BlockItem`s, getting them to actually remember their FlagPoles when placed must be done in code, usually by storing the FlagPole in a Block Entity associated with the Block. You can use the class [`GenericFlagPole`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/GenericFlagPole.java) for this, which has the necessary serialization functions.
 
-If you are making a Create add-on, add a `FlagPoleBehaviour` to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:contaminable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/contaminable_kinetic`). TODO code example
+If you are making a Create add-on, add a [`FlagPoleBehaviour`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/FlagPoleBehaviour.java) to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:contaminable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/contaminable_kinetic`).
 
 ### Recipes
 
