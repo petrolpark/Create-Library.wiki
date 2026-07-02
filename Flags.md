@@ -88,7 +88,7 @@ Modifying Flags:
 
 Flags (as defined above) are data-driven objects, meaning they can be added by datapacks (and any datapack-modifying programs like KubeJS). Flaggables are not.
 
-Flags belong to the `petrolpark:flag` data [Registry](https://docs.neoforged.net/docs/concepts/registries/) and can be registered in the usual way by adding a file `data/yourmodid/petrolpark/flag/your_flag.json` with the following structure:
+Flags belong to the `petrolpark:flag` data [Registry](https://docs.neoforged.net/docs/concepts/registries/) and can be registered in the usual way by adding a file `data/examplemod/petrolpark/flag/my_flag.json` with the following structure:
 
 ```json
 {
@@ -96,7 +96,7 @@ Flags belong to the `petrolpark:flag` data [Registry](https://docs.neoforged.net
  "color": 5635925,
  "absent_color": 16733525,
  "children": [
-  "yourmodid:other_flag"
+  "examplemod:my_other_flag"
  ]
 }
 ```
@@ -113,16 +113,29 @@ Flags belong to the `petrolpark:flag` data [Registry](https://docs.neoforged.net
 
 - `children` is a list of [[child Flags]] IDs. It can be empty.
 
-You must also add the following entries to your language files (unless your Flag is Tagged `petrolpark:hidden`):
+You must also add the following entries to your language files (unless your Flag is tagged`petrolpark:hidden`):
 
 ```json
- "contaminant.yourmodid.your_flag": "Has my Flag",
- "contaminant.yourmodid.your_flag.absent": "Doesn't have my Flag"
+ "flag.examplemod.my_flag": "Has my Flag",
+ "flag.examplemod.my_flag.absent": "Doesn't have my Flag"
 ```
 
 ## Intrinsic Flags
 
-It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting items that do not intrinsically have that Flag; otherwise you should use a [tag](http://minecraft.wiki/w/Tag) instead of a Flag. You can define intrinsic Flags for items and fluids in the corresponding [data maps](https://docs.neoforged.net/docs/resources/server/datamaps/), both with ID `petrolpark:intrinsic_flags`.
+It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting items that do not intrinsically have that Flag; otherwise you should use a [tag](http://minecraft.wiki/w/Tag) instead of a Flag. You can define intrinsic Flags for items and fluids in the corresponding [data maps](https://docs.neoforged.net/docs/resources/server/datamaps/), both with ID `petrolpark:intrinsic_flags`. These data map files have the following structure:
+
+```json
+{
+ "values": {
+  "#examplemod:always_has_my_flags": [
+    "examplemod:my_flag_1",
+    "examplemod:my_flag_2"
+  ]
+ }
+}
+```
+
+The usual data map features of removal and replacement apply.
 
 ## Datapack Structure
 
