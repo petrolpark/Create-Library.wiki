@@ -1,4 +1,4 @@
-Teams are convenient ways to refer to collections of players. They are separate from, but interact with, vanilla's [Scoreboard Teams](https://minecraft.wiki/w/Commands/team): the Library does not provide a way to create, add players to or remove players from Teams (this also distinguishes them from FTB Teams, for example). Unlike scoreboard teams and FTB teams, Players can belong to multiple Petrolpark Teams. Information (specifically [data components](https://minecraft.wiki/w/Data_component_format)) can be stored per Team.
+Teams are convenient ways to refer to collections of players. They are separate from, but interact with, vanilla's [scoreboard teams](https://minecraft.wiki/w/Commands/team): the Library does not provide a way to create, add players to or remove players from Teams (this also distinguishes them from FTB Teams, for example). Unlike scoreboard teams and FTB teams, Players can belong to multiple Petrolpark Teams. Information (specifically [data components](https://minecraft.wiki/w/Data_component_format)) can be stored per Team.
 
 The motivation for this system is to allow players to share progress through some upcoming Petrolpark mods.
 
@@ -22,7 +22,7 @@ Vanilla Scoreboard Teams count as (Petrolpark) Teams. Like for all (Petrolpark) 
 
 # Custom Implementations
 
-You must extend [`ITeam`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/ITeam.java) and [`ITeam.Provider`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/ITeam.java), the latter of which has a `ITeam.ProviderType` "serializer type" object (like used for [[Number Providers]], Loot Table entries etc.) that must be registered to the `petrolpark:team_provider_types` registry. `ITeam.Provider` must contain enough information to uniquely identify the Team.
+You must extend [`ITeam`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/ITeam.java) and [`ITeam.Provider`](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/world/entity/player/team/ITeam.java), the latter of which has a `ITeam.ProviderType` "serializer type" object (like used for [[number providers]], loot table entries etc.) that must be registered to the `petrolpark:team_provider_types` registry. `ITeam.Provider` must contain enough information to uniquely identify the Team.
 
 You must also manually store Teams' Data Components. Obviously the built-in implementations are a good indication of how this should be done.
 
