@@ -1,10 +1,10 @@
-**Wooden Items** refers specifically to blocks and items that can be crafted out of any wood, vanilla or modded, which this Library provides. For items, this information is stored in the `petrolpark:wood` data component.
+**Wooden Items** refers specifically to blocks and items that can be crafted out of any wood, vanilla or modded, which this Library provides. For items, this information is stored in the `petrolpark:wood` data component. This is a similar functionality to [Every Compat (Wood Good)](https://modrinth.com/mod/every-compat), but this Library's version is slightly narrower in its remit.
 
 ## Models
 
 Wooden Item models use the relevant **oak** texture for any texture that should change based on the wood the item is made of. At runtime, the oak textures will be replaced with the textures for the correct wood.
 
-To create a model for a Wooden Item, use the `petrolpark:wooden` [geometry loader](https://docs.neoforged.net/docs/resources/client/models/modelloaders/) and place the file in the usual place. This has a single parameter, `template`, which should be the model of the item with the **oak** equivalent for all wood textures. For example, the following just copies the model for logs:
+To create a model for a Wooden Item (or block), use the `petrolpark:wooden` [geometry loader](https://docs.neoforged.net/docs/resources/client/models/modelloaders/) and place the file in the usual place. This has a single parameter, `template`, which should be the model of the item with the **oak** equivalent for all wood textures. For example, the following just copies the model for logs:
 
 ```json
 {
