@@ -1,4 +1,4 @@
-This Library introduces an API for **Flags**. This allows various objects (most prevalently Items, but also Fluids, Entities and some Block Entities) to have things called **Flags**. These are simple things that these flaggable objects either do or do not possess. A key feature of these Flags is that they are preserved when crafting with Items.
+This Library introduces an API for **Flags**. This allows various objects (most prevalently items, but also fluids, entities and some block entities) to have things called **Flags**. Flaggable objects (like item stacks and fluid stacks) either do or do not possess a given flag. A key feature of these Flags is that they are preserved when crafting.
 
 ### Tags vs Flags
 
@@ -9,7 +9,7 @@ Vanilla Minecraft already has a system of [Tags](http://minecraft.wiki/w/Tag), w
 | Origin | Vanilla Minecraft | This Library |
 | Scope | Any registered "definition" object, e.g. `Item` and `Fluid` | Some "instance" objects. Built-in implementations are for `ItemStack`, `FluidStack` and certain `BlockEntity`s |
 | Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, by commands, in loot tables, etc.) |
-| Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#defining-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
+| Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#intrinsic-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
 | Appearance | Generally not shown to the player except in advanced tooltips and JEI. It is possible but not mandatory to define a name (apart from the internal ID) | Shown in the tooltips of item stacks and names of fluid stacks. A defined name and color are encouraged |
 
 ### Definitions
@@ -120,4 +120,4 @@ You must also add the following entries to your language files (unless your Flag
 
 ## Intrinsic Flags
 
-It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting; otherwise you should use a Tag instead of a Flag. 
+It may be your wish that all stacks of a particular item (or all fluid stacks of a particular fluid, etc.) have a certain Flag. This is only useful in crafting; otherwise you should use a [Tag](http://minecraft.wiki/w/Tag) instead of a Flag. 
