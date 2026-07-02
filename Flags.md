@@ -10,7 +10,7 @@ Vanilla Minecraft already has a system called "[tags](http://minecraft.wiki/w/Ta
 | Scope | Any registered "definition" object, e.g. `Item` and `Fluid` | Some "instance" objects. Built-in implementations are for `ItemStack`, `FluidStack` and certain `BlockEntity`s |
 | Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, by commands, in loot tables, etc.) |
 | Perpetuation | `ItemStack`s of `Item`s (for example) have the same tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#intrinsic-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
-| Appearance | Generally not shown to the player except in advanced tooltips and JEI. It is possible but not mandatory to define a name (which is separate from the internal ID) | Shown in the tooltips of item stacks and names of fluid stacks. A defined name and color are encouraged |
+| Appearance | Generally not shown to the player except in advanced tooltips and recipe viewers. It is possible but not mandatory to define a name (which is separate from the internal ID) | Shown in the tooltips of item stacks and names of fluid stacks. A defined name and color are encouraged |
 
 ### Definitions
 
