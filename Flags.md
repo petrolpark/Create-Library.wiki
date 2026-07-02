@@ -40,7 +40,7 @@ ItemFlagPole.propagate(streamOfMyInputStacks, outputStack);
 
 There are slightly different versions of this method available in the [IFlagPole](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/IFlagPole.java) class, including for mixtures of items and fluids.
 
-This exact thing is done numerous times in the Library's code. See [`CraftingMenuMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/CraftingMenuMixin) and [`AbstractCookingRecipeMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/AbstractCookingRecipeMixin) for examples. You should also trigger [[Item Decay]] at these points.
+This exact thing is done numerous times in the Library's code. See [`CraftingMenuMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/CraftingMenuMixin.java) and [`AbstractCookingRecipeMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/AbstractCookingRecipeMixin.java) for examples. You should also trigger [[Item Decay]] at these points.
 
 ## Using Flags in Code
 
