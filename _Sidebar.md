@@ -57,6 +57,10 @@ Balanced and versatile "uncrafting" API
 ### [[Recipe Books]]
 Gating Recipes for vanilla and modded items behind item unlocks
 
+# [[Shared Features]]
+
+Features (like blocks, items and mob effects) shared between multiple Petrolpark (and other) mods
+
 # Changelogs
 
 [[1.3.1]], [[1.3.2]], [[1.3.3]], [[1.3.4]] <br>
