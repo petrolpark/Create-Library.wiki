@@ -136,15 +136,17 @@ It may be your wish that all stacks of a particular item (or all fluid stacks of
 ```json
 {
  "values": {
-  "#examplemod:always_has_my_flags": [
-    "examplemod:my_flag_1",
+  "#examplemod:always_has_my_flag_1": [
+    "examplemod:my_flag_1"
+  ],
+  "#examplemod:always_has_my_flag_2": [
     "examplemod:my_flag_2"
-  ]
+  ],
  }
 }
 ```
 
-The usual data map features of removal and replacement apply.
+The usual data map features of removal and replacement apply. See the [NeoForge documentation](https://docs.neoforged.net/docs/resources/server/datamaps/) for more information.
 
 ## Datapack Structure
 
@@ -159,8 +161,10 @@ data
 |   |       └── my_flag_2.json
 |   └── tags
 |       ├── fluid
-|       |   └── always_has_my_flag_1.json
+|       |   ├── always_has_my_flag_1.json
+|       |   └── always_has_my_flag_2.json
 |       └── item
+|           ├── always_has_my_flag_1.json
 |           └── always_has_my_flag_2.json
 └── petrolpark
     ├── data_maps
