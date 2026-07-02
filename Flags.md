@@ -10,7 +10,7 @@ Vanilla Minecraft already has a system of [Tags](http://minecraft.wiki/w/Tag), w
 | Scope | Any registered "definition" object, e.g. `Item` and `Fluid` | Some "instance" objects. Built-in implementations are for `ItemStack`, `FluidStack` and certain `BlockEntity`s |
 | Modification | Modifiable only by datapacks, requiring a reload to update | Modifiable at runtime (in code, by commands, in loot tables, etc.) |
 | Perpetuation | `ItemStack`s of `Item`s (for example) have the same Tags, regardless of how they were obtained | While some `Item`s (for example) have [intrinsic](#intrinsic-flags) Flags and so their `ItemStack`s are always flagged, generally Flags propagate through crafting and depend on how the `ItemStack` is obtained |
-| Appearance | Generally not shown to the player except in advanced tooltips and JEI. It is possible but not mandatory to define a name (apart from the internal ID) | Shown in the tooltips of item stacks and names of fluid stacks. A defined name and color are encouraged |
+| Appearance | Generally not shown to the player except in advanced tooltips and JEI. It is possible but not mandatory to define a name (which is separate from the internal ID) | Shown in the tooltips of item stacks and names of fluid stacks. A defined name and color are encouraged |
 
 ### Definitions
 
@@ -22,11 +22,11 @@ When these words are capitalized in this Wiki and in the JavaDocs, they refer to
 
 ## Flagged Items
 
-The primary use of Flags are with Item Stacks, as these are the things Players craft with the most. By default, the only items marked as flaggable are most vanilla non-`BlockItem`s, but the system is abstract and can be applied to any item. Items which can be placed as blocks cannot be flagged (easily) as FlagPoles are stored in Item Stacks' [Components](https://docs.neoforged.net/docs/items/datacomponents/) and these are not preserved when blocks are placed.
+The primary use of Flags are with item stacks, as these are the things players craft with the most. By default, the only items marked as flaggable are most vanilla non-`BlockItem`s, but the system is abstract and can be applied to any item. Items which can be placed as blocks cannot be flagged (easily) as FlagPoles are stored in item stacks' [Components](https://docs.neoforged.net/docs/items/datacomponents/) and these are not preserved when blocks are placed.
 
 You can make an item flaggable by adding it to the Item Tag `petrolpark:flaggable`. But if you are applying this to `BlockItem`s, getting them to actually remember their FlagPoles when placed must be done in code, usually by storing the FlagPole in a Block Entity associated with the Block. You can use the class `GenericFlagPole` for this.
 
-If you are a Create add-on, add a `FlagPoleBehaviour` to the Block Entity Behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose Block Entity Types are in the Tag `petrolpark:contaminable_kinetic`, if you are looking for a code example.
+If you are making a Create add-on, add a `FlagPoleBehaviour` to the block entity behaviours. This is done automatically for any Blocks implementing Create's `KineticBlock` and whose block entity types are in the tag `petrolpark:contaminable_kinetic` (the full path is `.../data/petrolpark/tags/block_entity_type/contaminable_kinetic`). TODO code example
 
 ### Recipes
 
