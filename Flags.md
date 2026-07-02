@@ -101,7 +101,7 @@ Flags (as defined above) are data-driven objects, meaning they can be added by d
 
 - `preservation_proportion` is the required proportion of total input Items (or total millibuckets of input Fluid etc.) which must have this Flag in order for the result to also be given the Flag. It must be a number between `0.0` and `1.0` inclusive.
 
-  For example, if the preservation proportion is `0.5`, then crafting an iron ingot out of 4 flagged and 5 unflagged iron nuggets will produce an unflagged ingot, but 5 flagged nuggets (or more) will produce a flagged ingot. This count only includes flaggable items (e.g. not `BlockItem`s), and does not care about the individual input items, only the *total number*. For example, a pickaxe made from two flagged sticks, one flagged ingot and an unflagged ingot will still produce a flagged product, even though individually under `0.5` of the ingots are flagged.
+  For example, if the preservation proportion is `0.5`, then crafting an iron ingot out of 4 flagged and 5 unflagged iron nuggets will produce an unflagged ingot, but 5 flagged nuggets (or more) will produce a flagged ingot. This count only includes flaggable items (e.g. not `BlockItem`s), and does not care about the individual input items, only the *total number*. For example, a pickaxe made from two flagged sticks, one flagged ingot and two unflagged ingots will still produce a flagged product, even though if you consider the ingots alone then under `0.5` of them are flagged. More than `0.5` of *all* the flaggable ingredients are flagged, so the product is too.
 
   `preservation_proportion: 0.0` will mean any flagged inputs at all will produce a flagged output. There still has to be at least one; it won't just apply to every item crafted.
 
