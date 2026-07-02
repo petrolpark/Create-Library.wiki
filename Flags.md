@@ -136,9 +136,11 @@ data
 └── petrolpark
     ├── data_maps
     |   ├── fluid
-    |   |
+    |   |   ├── intrinsic_flags.json
+    |   |   └── shown_if_absent_flags.json
     |   └── item
-    |
+    |       ├── intrinsic_flags.json
+    |       └── shown_if_absent_flags.json
     └── tags
         ├── fluid
         |   └── flaggable.json
