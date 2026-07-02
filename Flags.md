@@ -38,7 +38,7 @@ It is strongly recommended that if you are developing a mod with this Library as
 ItemFlagPole.propagate(streamOfMyInputStacks, outputStack);
 ```
 
-There are slightly different versions of this method available in the [IFlagPole](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/IFlagPole.java) class, including for mixtures of items and fluids.
+(There are slightly different versions of this method available in the [IFlagPole](../blob/1.21.1/src/main/java/petrolpark/mc/library/core/flags/IFlagPole.java) class, including for mixtures of items and fluids).
 
 This exact thing is done numerous times in the Library's code. See [`CraftingMenuMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/CraftingMenuMixin.java) and [`AbstractCookingRecipeMixin`](../blob/1.21.1/src/main/java/petrolpark/mc/library/mixin/AbstractCookingRecipeMixin.java) for examples. You should also trigger [[Item Decay]] at these points.
 
@@ -58,7 +58,7 @@ ItemFlagPole.get(ItemStack);
 FluidFlagPole.get(FluidStack);
 ```
 
-Once you have a FlagPole, the methods to add and remove Flags are fairly self-explanatory, and are explained in more detail in the javadocs:
+Once you have a FlagPole, the methods to add and remove Flags are fairly self-explanatory, but are explained in more detail in the javadocs:
 
 ```java
 IFlagPole<?, ?> contamination = ItemFlagPole.get(stack); // Get the FlagPole of some ItemStack
@@ -71,7 +71,7 @@ flagPole.unflag(myFlag);
 
 ## Using Flags in Datapacks
 
-FlagPoles can also be accessed in data-driven resources like Loot Tables, Advancements and Recipes:
+FlagPoles can also be accessed in data-driven resources like loot tables, advancements and recipes:
 
 Checking Flags:
 
@@ -82,7 +82,7 @@ Modifying Flags:
 
 - LootItemFunction TODO
 - GlobalLootModifier TODO
-- The `/petrolpark flag <entities> <flag>` command adds the Flag to the item held in the main hand of targeted entities
+- The `/petrolpark flag <entities> <flag>` command adds the Flag to the item held in the main hand of targeted entities, similarly to the [`/enchant` command](https://minecraft.wiki/w/Commands/enchant)
 
 ## Defining Flags
 
