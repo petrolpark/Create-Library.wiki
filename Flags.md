@@ -139,15 +139,20 @@ The usual data map features of removal and replacement apply.
 
 ## Datapack Structure
 
-If you touch on all of the datapack objects referenced in this article, then the datapack will contain this structure:
+If you touch on all of the datapack objects referenced in this article, then the datapack might contain a structure like this:
 
 ```
 data
 ├── examplemod
-|   └── petrolpark
-|       └── flag
-|           ├── my_flag_1.json
-|           └── my_flag_2.json
+|   ├── petrolpark
+|   |   └── flag
+|   |       ├── my_flag_1.json
+|   |       └── my_flag_2.json
+|   └── tags
+|       ├── fluid
+|       |   └── always_has_my_flag_1.json
+|       └── item
+|           └── always_has_my_flag_2.json
 └── petrolpark
     ├── data_maps
     |   ├── fluid
