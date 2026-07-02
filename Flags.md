@@ -101,9 +101,9 @@ Flags (as defined above) are data-driven objects, meaning they can be added by d
 
 - `preservation_proportion` is the required proportion of total input Items (or total millibuckets of input Fluid etc.) which must have this Flag in order for the result to also be given the Flag. It must be a number between `0.0` and `1.0` inclusive.
 
-  For example, if the preservation proportion is `0.5`, then crafting an Iron Ingot out of 4 flagged and 5 unflagged Iron Nuggets will produce an unflagged Ingot, but 5 flagged Nuggets (or greater) will produce a flagged Ingot. This count only includes flaggable items (e.g. not `BlockItem`s), and does not care about the individual input items, only the total number.
+  For example, if the preservation proportion is `0.5`, then crafting an iron ingot out of 4 flagged and 5 unflagged iron nuggets will produce an unflagged ingot, but 5 flagged nuggets (or more) will produce a flagged ingot. This count only includes flaggable items (e.g. not `BlockItem`s), and does not care about the individual input items, only the *total number*. For example, a pickaxe made from two flagged sticks, one flagged ingot and an unflagged ingot will still produce a flagged product, even though individually under `0.5` of the ingots are flagged.
 
-  `preservation_proportion: 0.0` will mean any flagged inputs at all will produce a flagged output. There still has to be at least one---it won't just apply to every item crafted.
+  `preservation_proportion: 0.0` will mean any flagged inputs at all will produce a flagged output. There still has to be at least one; it won't just apply to every item crafted.
 
 - `color` is the color of the tooltip that renders when an Item Stack has the Flag. This can either be as an (A)RGB color code converted to denary (as above), or an object specifying the fields individually. These are equivalent:
 
@@ -116,7 +116,7 @@ Flags (as defined above) are data-driven objects, meaning they can be added by d
   }
   ```
   
-  `r`, `g` and `b` can be integers from `0` to `255` or real numbers from `0.0` to `1.0`, but they must all use the same format.
+  `r`, `g` and `b` can be integers from `0` to `255` inclusive or decimals from `0.0` to `1.0` inclusive, but they must all use the same format.
 
 - `absent_color` is the color of the tooltip that renders when an item stack does not have a Flag, specified in the same format as `color`. Note you will only see this tooltip if the item includes the Flag in the item data map `petrolpark:shown_if_absent_flags`.
 
